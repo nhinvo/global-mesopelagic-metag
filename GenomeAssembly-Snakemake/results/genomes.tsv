@@ -1,0 +1,13 @@
+BMC Sequence run ID	BMC barcode	fasta path	Enrichment ID	fasta_file_name
+241209Chi	bc1022	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1022_P2454.fasta	P2454	241209Chi_bc1022_P2454.fasta
+241209Chi	bc1021	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1021_P2418.fasta	P2418	241209Chi_bc1021_P2418.fasta
+241209Chi	bc1020	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1020_P2404.fasta	P2404	241209Chi_bc1020_P2404.fasta
+241209Chi	bc1019	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1019_P2375.fasta	P2375	241209Chi_bc1019_P2375.fasta
+241209Chi	bc1018	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1018_P2205.fasta	P2205	241209Chi_bc1018_P2205.fasta
+241209Chi	bc1017	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1017_P2211.fasta	P2211	241209Chi_bc1017_P2211.fasta
+241209Chi	bc1016	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1016_P2207.fasta	P2207	241209Chi_bc1016_P2207.fasta
+241209Chi	bc1015	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/241209Chi_bc1015_P2362.fasta	P2362	241209Chi_bc1015_P2362.fasta
+240718Chi	bc1010	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/240718Chi_bc1010_P2373.fasta	P2373	240718Chi_bc1010_P2373.fasta
+240718Chi	bc1011	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/240718Chi_bc1011_P2374.fasta	P2374	240718Chi_bc1011_P2374.fasta
+240718Chi	bc1012	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/240718Chi_bc1012_P2208.fasta	P2208	240718Chi_bc1012_P2208.fasta
+230329Chi	bc1008	/orcd/data/chisholm/001/nvo/projects/25_Allison_PacBio_GenomeClosing/GenomeAssembly-Snakemake/PostSnakemake/ObtainGenomePath/data/genomes/230329Chi_bc1008_P2214.fasta	P2214	230329Chi_bc1008_P2214.fasta

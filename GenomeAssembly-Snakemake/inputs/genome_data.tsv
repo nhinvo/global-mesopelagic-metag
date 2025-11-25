@@ -1,0 +1,16 @@
+File name	Enrichment ID	Genome Clade/grade	Depth (m)	Lat/Long	UNOLS ID	Cruise ID	Date	Prefiltration size (um) or raw seawater	Media	NCBI Bioproject	NCBI	BMC Sequence run ID	BMC barcode	BMC submission sample ID (the sample order number we submitted)	BMC's sample ID "D number"	Sequence date	Allison's culture ID	Closed Genome Path	Notes about additional genomes or sequences 
+	P2362	LLI	1000	22.75 N 158 W	KM2317	HOT 346	Nov-23	1.2	Pro99			241209Chi	bc1015		D25-255		62		Winogradskyella, Marinobacter, Gracilimonas
+	P2373	LLI	1000	22.75 N 158 W	KM2317	HOT 346	Nov-23	Raw	Pro99			240718Chi	bc1010		D24-11816 		73		
+	P2374	LLI	1000	22.75 N 158 W	KM2317	HOT 346	Nov-23	Raw	Pro99			240718Chi	bc1011		D24-11817		74		
+	P2375	LLII/III	1000	22.75 N 158 W	KM2317	HOT 346	Nov-23	Raw	Pro2			241209Chi	bc1019		D25-259		75		contains Roseovarius
+	P2204	HLII	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			only metagenome					4		
+	P2205	HLII	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			241209Chi	bc1018		D25-258		5		only Pro
+	P2207	HLII	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			241209Chi	bc1016		D25-256		7		contains Balneolales, Marinobacter
+	P2208	HLII	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			240718Chi	bc1012		D24-11818		8		
+	P2210	LLI	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			only metagenome					10		
+	P2211	HLII	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			241209Chi	bc1017		D25-257		11		contains Balneolales, Marinobacter, Sulfitobacter
+	P2214	LLII/III	1000	23.25N 154.36 W	KM2209	Paragon II	Aug-22	1.2	Pro99			230329Chi	bc1008		D23-4305		14		They ran this 2x because of poor sequencing quality on one run (I think the first run).   Barcode is bc1008 and bc1018. There is also Illumina data called 230329ChiA which might be confusing as well. 
+	P2404	LLIV	500	31.67 N 64.17 W	AE2412	BATS 415a	May-24	20	Pro99			241209Chi	bc1020		D25-260		4		contains Thalassospira and Alteromonas
+	P2417	HLII	500	31.67 N 64.17 W	AE2412	BATS 415a	May-24	Raw	Pro99			only metagenome and Sanger sequencing					17		
+	P2418	LLI	500	31.67 N 64.17 W	AE2412	BATS 415a	May-24	Raw	Pro99			241209Chi	bc1021		D25-261		18		only Pro
+	P2454	LLI	1000	31.67 N 64.17 W	AE2412	BATS 415a	May-24	1.2	Pro99			241209Chi	bc1022		D25-262		54		contains Marinobacter and Gracilimonas

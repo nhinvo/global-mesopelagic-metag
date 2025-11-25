@@ -1,0 +1,54 @@
+snakefile: workflow/Snakefile
+jobs: 50  # number of jobs (samples) to process at once 
+latency-wait: 120
+rerun-incomplete: True
+keep-going: True
+configfile: inputs/config.yaml
+keep-incomplete: False
+
+# unlock: True
+# dry-run: True
+
+# use the same conda env download dir 
+use-conda: True
+conda-frontend: conda
+conda-prefix: /orcd/data/chisholm/002/hstor001/nvo/projects/25_PST_GORGDark_Benchmarking/3.LOD_Benchmark/.snakemake_conda_env
+
+
+cluster: 
+  mkdir -p logs/{rule} &&
+  sbatch
+    --partition={resources.partition}
+    --ntasks={resources.tasks}
+    --cpus-per-task={resources.cpus_per_task}
+    --mem={resources.mem}
+    --time={resources.time}
+    --job-name=6-{rule}-%j
+    --output="logs/{rule}/{wildcards}.out"
+    --error="logs/{rule}/{wildcards}.err"
+
+# adjust as needed (increase cpus_per_task and mem if files are larger)
+default-resources: 
+  - time="12:00:00"  # default time 
+  - partition="newnodes"
+  - mem=5000  # default memory 
+  - cpus_per_task=1  # default: most rules aren't multi-threaded
+  - tasks=1
+
+# adjust as needed (increase cpus_per_task and mem if files are larger)
+set-resources:
+  # multi-threaded rules
+  - run_trim_PE:cpus_per_task=10
+  - kaiju_run:cpus_per_task=10
+  - blast_reads:cpus_per_task=10
+
+  # memory intensive rules
+  - run_trim_PE:mem=50000
+  - kaiju_run:mem=50000
+  - blast_reads:mem=50000
+  - normalize_reads:mem=50000
+
+  # redirect kaiju_run to a different partition
+  # - kaiju_run:partition="newnodes"
+  - kaiju_name:partition="sched_mit_chisholm"
+  - kaiju_summary_taxa:partition="sched_mit_chisholm"

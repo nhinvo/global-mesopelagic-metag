@@ -1,0 +1,85 @@
+from pathlib import Path
+import pandas as pd
+
+### Load samples.tsv file and obtain list of samples ###
+SAMPLE_TABLE = pd.read_csv(config["input"]["sample table"], index_col="sample", sep="\t")
+SAMPLE_TABLE.index = SAMPLE_TABLE.index.map(str)  # convert index (samples) to string 
+SAMPLES = SAMPLE_TABLE.index.tolist()  # obtain list of samples 
+
+##### Define intermediate/results files/directories #####
+scratch_dir = Path(config["scratch directory"])
+results_dir = Path(config["results directory"])
+
+Path(scratch_dir).mkdir(exist_ok=True, parents=True)
+Path(results_dir).mkdir(exist_ok=True, parents=True)
+
+scratch_dict = {
+    "QC": scratch_dir / "QC",  # QC: read trimming/filtering
+    "genome_assembly": scratch_dir / "genome_assembly",  # read assembly 
+    "read_mapping": scratch_dir / "read_mapping",  # read mapping (pre-binning)
+    "metabat_binning": scratch_dir / "metabat_binning",  # metabat2 assembly binning 
+    "checkm_bin_quality": scratch_dir / "checkm_bin_quality",  # bin quality
+    "gtdb_classification": scratch_dir / "gtdb_classification",  # GTDB-tk taxonomic classification 
+    "fastANI": scratch_dir / "fastANI",  # many-to-many bin fastANI
+    "prokka_gene_annotation": scratch_dir / "prokka_gene_annotation",  # prokka gene annotations 
+    "eggnog_gene_annotation": scratch_dir / "eggnog_gene_annotation",  # eggnog on prokka annotation
+}
+
+results_dict = {
+    # binning, quality, and classification final table
+    'aggregate_table': results_dir / "aggregate_table.tsv", 
+
+    # mapping statistics
+    'mapping_stats': results_dir / "mapping_stats.tsv", 
+
+    # fastANI results between Pro bins
+    'fastANI_Prochlorococcus': results_dir / "fastANI_Prochlorococcus.tsv", 
+
+    # table of paths to each bin's prokka .gff files
+    'prokka_final_gff': results_dir / "prokka_gff_paths.tsv", 
+
+    # table of paths to each bin's eggnog .gff files
+    'eggnog_final_gff': results_dir / "eggnog_gff_paths.tsv", 
+}
+
+##### Define the file files to generate #####
+# define output files that aren't conditional 
+pipeline_output = [
+    results_dict['aggregate_table'], 
+    results_dict['mapping_stats'], 
+]
+
+# add extra output if specified 
+if config['additional output']['genome comparison']:
+    pipeline_output.append(results_dict['fastANI_Prochlorococcus'])
+
+if config['additional output']['prokka gene annotation']:
+    pipeline_output.append(results_dict['prokka_final_gff'])
+
+if config['additional output']['eggnog gene annotation']:
+    pipeline_output.append(results_dict['eggnog_final_gff'])
+
+# calling rule all 
+rule all:
+    input:
+        pipeline_output, 
+
+##### Import Pre-processing Rules: Illumina, Nanopore, or PacBio HiFi #####
+# assembly program output filename (spades vs. flye)
+assembly_fname = "scaffolds" if config["input"]["seq data type"] == "illumina short read" else "assembly"
+
+if config["input"]["seq data type"] == "illumina short read":
+    for smk_file in Path('workflow/rules/illumina_shortread_preprocessing').glob('*smk'):
+        include: str(smk_file).replace('workflow/', '')  
+
+if config["input"]["seq data type"] == "nanopore long read":
+    for smk_file in Path('workflow/rules/nanopore_longread_preprocessing').glob('*smk'):
+        include: str(smk_file).replace('workflow/', '') 
+
+if config["input"]["seq data type"] == "pacbio hifi long read":
+    for smk_file in Path('workflow/rules/pacbiohifi_longread_preprocessing').glob('*smk'):
+        include: str(smk_file).replace('workflow/', '') 
+
+##### Import all .smk files for rules shared between both data types #####
+for smk_file in Path('workflow/rules').glob('*smk'):
+    include: str(smk_file).replace('workflow/', '') 

@@ -1,0 +1,45 @@
+50_Syn_50_Pro:
+  Prochlorococcus: 50
+  Synechococcus: 50
+55_Syn_45_Pro:
+  Prochlorococcus: 45
+  Synechococcus: 55
+60_Syn_40_Pro:
+  Prochlorococcus: 40
+  Synechococcus: 60
+65_Syn_35_Pro:
+  Prochlorococcus: 35
+  Synechococcus: 65
+70_Syn_30_Pro:
+  Prochlorococcus: 30
+  Synechococcus: 70
+75_Syn_25_Pro:
+  Prochlorococcus: 25
+  Synechococcus: 75
+80_Syn_20_Pro:
+  Prochlorococcus: 20
+  Synechococcus: 80
+90_Syn_10_Pro:
+  Prochlorococcus: 10
+  Synechococcus: 90
+95_Syn_5_Pro:
+  Prochlorococcus: 5
+  Synechococcus: 95
+99.5_Syn_0.5_Pro:
+  Prochlorococcus: 0.5
+  Synechococcus: 99.5
+99.6_Syn_0.4_Pro:
+  Prochlorococcus: 0.4
+  Synechococcus: 99.6
+99.7_Syn_0.3_Pro:
+  Prochlorococcus: 0.3
+  Synechococcus: 99.7
+99.8_Syn_0.2_Pro:
+  Prochlorococcus: 0.2
+  Synechococcus: 99.8
+99.9_Syn_0.1_Pro:
+  Prochlorococcus: 0.1
+  Synechococcus: 99.9
+99_Syn_1_Pro:
+  Prochlorococcus: 1
+  Synechococcus: 99

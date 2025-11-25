@@ -1,0 +1,61 @@
+snakefile: workflow/Snakefile
+configfile: inputs/config.yaml
+
+rerun-incomplete: True
+latency-wait: 120
+keep-going: True
+keep-incomplete: False
+
+# conda specifications
+use-conda: True
+conda-frontend: conda
+
+# unlock: True  
+# dry-run: True  
+
+# SLURM Specifications
+    # --ntasks={resources.tasks}
+cluster: 
+  mkdir -p logs/jobs &&
+  sbatch
+    --partition={resources.partition}
+    --cpus-per-task={resources.cpus_per_task}
+    --mem={resources.mem}
+    --exclusive 
+    --time={resources.time}
+    --job-name=cov-smk
+    --output="logs/jobs/%j_{wildcards}.out"
+    --error="logs/jobs/%j_{wildcards}.err"
+
+
+# HPC Resource Specifications 
+# number of jobs/processes/samples running at once 
+jobs: 40
+
+# adjust as needed (increase time and mem if input files are large)
+default-resources: 
+  - partition="sched_mit_hill"
+  - time="12:00:00" 
+  - mem=3500  
+  - cpus_per_task=1 
+  # - tasks=1 
+
+# adjust as needed (increase cpus_per_task and mem if input files are large)
+set-resources:
+  - run_trim_PE:partition="mit_normal"  
+  - run_trim_PE:cpus_per_task=10
+  - run_trim_PE:mem=50000
+
+  - cov_aggregate_parsed:partition="sched_mit_chisholm"  
+  - normalize_subsets:cpus_per_task=1
+  - normalize_subsets:mem=200000
+
+  - kaiju_run:cpus_per_task=16
+  - kaiju_run:mem=63000
+  - cov_blast_reads:cpus_per_task=16
+  - cov_blast_reads:mem=63000
+
+  - cov_parse_blast:partition="newnodes"
+  - cov_parse_blast:cpus_per_task=1
+  - cov_parse_blast:mem=63000
+

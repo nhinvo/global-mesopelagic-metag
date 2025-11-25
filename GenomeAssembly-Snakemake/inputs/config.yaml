@@ -1,0 +1,18 @@
+experiment_name: MAG assembly pipeline 
+
+input: 
+  sample table: inputs/samples.tsv
+  seq data type: pacbio hifi long read
+  adapter_file: inputs/all_illumina_adapters.fa  
+
+database: 
+  checkM database: /orcd/data/chisholm/002/hstor001/nvo/databases/checkM2_database/uniref100.KO.1.dmnd
+  GTDB database: /orcd/data/chisholm/002/hstor001/nvo/databases/GTDB/release220
+
+additional output:
+  genome comparison: False
+  prokka gene annotation: False
+  eggnog gene annotation: False
+
+scratch directory: scratch 
+results directory: results

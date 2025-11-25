@@ -1,0 +1,64 @@
+from pathlib import Path
+import shutil
+import pandas as pd
+import argparse
+import glob
+
+### Load samples.tsv file and obtain list of samples ###
+SAMPLE_TABLE = pd.read_csv(config["input"]["sample table"], index_col="sample", sep="\t")
+SAMPLE_TABLE.index = SAMPLE_TABLE.index.map(str)  # convert index (samples) to string 
+SAMPLES = SAMPLE_TABLE.index.tolist()  # obtain list of samples 
+
+##### Define intermediate/results files/directories #####
+scratch_dir = Path(config["scratch directory"])
+results_dir = Path(config["results directory"])
+
+Path(scratch_dir).mkdir(exist_ok=True, parents=True)
+Path(results_dir).mkdir(exist_ok=True, parents=True)
+
+scratch_dict = {
+    # read trimming 
+    "trimmed_reads": scratch_dir / "trimmed_reads",
+
+    # kaiju classification 
+    "classification": {
+        # output from kaiju run 
+        "base_kaiju": scratch_dir / "classification" /"base_kaiju",
+        # output from kaiju-addTaxonNames
+        "kaiju_name": scratch_dir / "classification" /"kaiju_name",
+        # filtered kaiju name output of pro reads only 
+        "kaiju_name_pro": scratch_dir / "classification" /"kaiju_name_pro",
+        # name of reads classified as Pro 
+        "pro_read_name": scratch_dir / "classification" /"pro_read_name",
+    }, 
+
+    # extracted Pro reads - fasta 
+    "pro_fasta": scratch_dir / "pro_fasta",
+
+    # coverage analysis 
+    "coverage_analysis": {
+        # diamond blast extracted Pro reads to obtain SCCG abundance 
+        "diamond_blast": scratch_dir / "coverage_analysis" / "diamond_blast",
+        # pre-processed output 
+        "parsed_blast": scratch_dir / "coverage_analysis" / "parsed_blast", 
+        # parse blast output 
+        "normalized_coverage": scratch_dir / "coverage_analysis" / "normalized_coverage", 
+    },
+}
+
+results_dict = {
+    # aggregated output from coverage analysis 
+    "normalized_coverage": results_dir / "normalized_coverage.tsv", 
+    "normalized_coverage_filtered": results_dir / "normalized_coverage_filtered.tsv", 
+    "failed_sites": results_dir / "coverage_failed_site.tsv", 
+}
+
+##### Define the file files to generate #####
+rule all:
+    input:
+        results_dict['normalized_coverage_filtered'],    
+
+##### Define the Rules that are used in this pipeline #####
+include: "rules/1.trim_reads.smk"
+include: "rules/2.run_kaiju.smk"
+include: "rules/3.coverage_analysis.smk"

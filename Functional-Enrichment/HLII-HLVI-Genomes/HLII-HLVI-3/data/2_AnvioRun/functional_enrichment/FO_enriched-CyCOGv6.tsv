@@ -1,0 +1,1619 @@
+	AG_349_M09	AG_360_I05	AG_422_K18	AG_430_I08	AG_464_N07	AG_903_J11	AG_915_L14	AH_321_G06	AM_121_L14	AM_121_L19	AM_124_D09	AM_127_D22	AM_127_M18	AM_130_B18	AM_130_D21	AM_130_K21	MIT9314	P2205	P2207	P2208	SB	scB245a_518A17
+hypothetical protein	15	17	259	16	26	335	13	8	135	174	205	168	182	196	240	367	509	500	453	493	483	466
+ATP-dependent Clp protease proteolytic subunit ClpP	0	0	2	1	1	2	0	0	3	3	2	3	2	0	1	3	3	3	3	3	3	3
+Chlorophyll A-B binding protein	0	0	4	0	0	3	0	0	2	2	1	2	3	2	2	3	5	5	5	6	5	5
+chaperonin GroEL	0	0	1	1	0	1	1	0	2	2	2	2	1	0	2	2	2	2	2	2	2	2
+membrane protease FtsH catalytic subunit	1	0	3	1	1	2	1	0	2	4	3	1	4	3	3	2	4	4	4	4	4	4
+DNA gyrase subunit A	0	1	1	2	0	2	0	0	0	3	1	1	1	3	1	2	2	2	2	2	2	2
+cytochrome b6-f complex iron-sulfur subunit	1	0	2	1	0	2	0	1	1	2	2	2	2	0	2	1	2	2	2	2	2	2
+exoribonuclease-2	0	0	2	1	0	2	0	0	0	2	2	3	1	2	2	1	2	2	2	2	2	1
+two component transcriptional regulator, winged helix family	3	1	3	0	2	3	3	2	0	3	2	2	1	0	3	3	5	5	4	5	5	5
+Protein of unknown function (DUF1651)	0	0	4	0	0	4	0	0	3	5	2	4	4	3	4	5	7	7	8	7	8	8
+HNH endonuclease	0	0	1	0	0	2	0	0	1	0	1	0	1	2	1	2	3	2	2	2	2	3
+amidohydrolase	0	0	2	1	0	2	0	0	0	2	2	0	2	0	2	2	2	2	2	2	2	1
+Protein of unknown function (DUF2854)	0	0	0	0	0	2	0	0	0	0	2	2	2	0	2	2	2	2	2	2	2	2
+Holliday junction DNA helicase subunit RuvB	0	0	2	0	1	2	0	0	0	2	0	0	2	0	2	2	2	2	2	2	2	1
+ATP-binding protein involved in chromosome partitioning	1	0	2	1	1	2	0	0	0	0	2	0	0	2	2	2	2	2	2	2	2	1
+NADH dehydrogenase subunit M	1	1	1	0	0	1	1	0	0	1	1	1	2	1	1	2	2	2	2	2	2	2
+Uncharacterized membrane protein	0	1	4	0	0	5	0	0	1	4	2	1	3	4	2	3	5	5	5	5	5	5
+peptidyl-tRNA hydrolase	1	0	0	1	1	2	0	1	0	0	2	0	2	2	2	0	2	2	2	2	2	1
+chlorophyll a/b binding light-harvesting protein PcbA	0	0	1	0	0	0	0	0	0	1	2	0	1	1	1	2	2	2	2	2	2	2
+RNA polymerase primary sigma factor	0	1	2	2	1	2	0	0	0	0	2	2	1	1	3	2	3	3	3	3	3	3
+ATP-binding cassette, subfamily B	0	0	2	0	3	3	1	1	2	5	8	1	0	3	2	5	6	5	8	8	6	7
+aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit A	0	0	0	1	2	1	1	1	2	0	2	0	0	2	0	2	2	2	2	2	2	1
+protein translocase subunit secA	1	1	2	1	2	1	0	1	0	1	2	0	0	0	0	2	2	2	2	2	2	2
+protein of unknown function (DUF4278)	0	0	1	0	0	1	0	0	1	0	2	1	1	0	1	1	2	2	2	2	1	1
+carbamoyl-phosphate synthase large subunit	1	1	1	1	1	1	0	1	0	1	1	0	2	1	0	1	1	1	1	1	1	1
+adenosylhomocysteinase	1	0	1	1	2	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+ATP synthase F1 subcomplex beta subunit	0	1	1	1	1	1	1	1	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+sec-independent protein translocase protein TatA	0	0	1	2	1	2	0	0	0	0	0	1	1	1	0	2	3	1	1	1	2	2
+tRNA (Guanine37-N(1)-) methyltransferase	0	1	0	2	1	0	2	0	0	0	0	2	1	2	1	1	2	2	1	2	1	2
+photosystem II P680 reaction center D1 protein	0	0	2	0	0	1	0	0	1	1	1	0	1	1	1	1	2	1	1	1	1	1
+chaperonin GroES	0	0	1	1	0	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+ATP synthase F1 subcomplex alpha subunit	0	0	1	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+RNA recognition motif. (a.k.a. RRM, RBD, or RNP domain)	0	0	3	0	0	2	0	0	0	3	0	1	3	2	0	1	2	2	2	2	2	3
+methionine adenosyltransferase	1	0	1	1	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1
+glutamate synthase (ferredoxin)	1	2	6	0	0	0	1	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Uncharacterized conserved protein, circularly permuted ATPgrasp superfamily	1	1	1	1	0	1	0	0	1	0	1	2	0	1	1	1	1	1	1	1	1	1
+DNA-directed RNA polymerase gamma chain	1	0	1	1	0	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+Iron-regulated ABC transporter membrane component SufB	1	1	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+Predicted unusual protein kinase regulating ubiquinone biosynthesis, AarF/ABC1/UbiB family	1	0	2	1	0	3	0	1	2	4	1	0	2	1	2	3	4	4	4	4	4	3
+acyl carrier protein	1	0	1	1	0	1	1	1	0	1	1	0	1	0	1	0	1	1	1	1	1	1
+ATP-dependent Clp protease ATP-binding subunit ClpX	1	2	1	1	1	1	0	0	2	1	1	1	1	0	0	1	1	1	1	1	1	1
+DNA polymerase-3 subunit gamma/tau	0	0	1	1	1	1	1	0	2	2	1	1	1	0	0	1	1	1	1	1	1	1
+GDPmannose 4,6-dehydratase	0	1	0	0	0	0	1	1	1	1	0	1	0	1	3	2	1	1	1	1	1	1
+type III pantothenate kinase	0	0	1	0	0	1	0	0	1	2	0	1	1	1	1	1	1	1	1	1	1	1
+4-amino-4-deoxy-L-arabinose transferase	0	0	1	0	0	2	0	0	0	1	2	2	2	2	2	3	2	2	2	2	1	2
+Recombination protein MgsA	0	0	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+glycine dehydrogenase (decarboxylating) alpha subunit /glycine dehydrogenase (decarboxylating) beta subunit	0	0	1	0	0	1	0	0	1	1	1	3	0	0	1	1	1	1	1	1	1	1
+Iron-regulated ABC transporter ATPase subunit SufC	1	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+phosphate ABC transporter substrate-binding protein, PhoT family	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	3	2	2	2	1	2	1
+phosphonate transport system permease protein	0	0	0	0	2	2	0	0	2	0	2	2	1	1	1	1	3	1	1	1	1	3
+LSU ribosomal protein L14P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+thioredoxin	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3303)	0	0	3	0	0	3	0	0	1	1	0	1	1	2	2	3	6	6	3	4	4	6
+LSU ribosomal protein L11P	1	0	1	1	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1
+rod shape-determining protein MreB	1	0	1	2	1	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+enolase	0	0	1	1	1	1	1	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+Prolipoprotein diacylglyceryl transferase	1	0	1	1	0	1	0	1	1	1	1	2	1	0	1	0	1	1	1	1	1	1
+DNA-(apurinic or apyrimidinic site) lyase /endonuclease III	1	1	0	1	0	1	0	1	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+acetyl-CoA carboxylase carboxyltransferase subunit alpha	1	1	0	3	0	2	1	2	0	2	3	1	1	1	2	2	2	2	2	2	2	2
+phospholipid/cholesterol/gamma-HCH transport system permease protein	0	0	1	0	0	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+apocytochrome f	0	0	1	0	0	1	0	0	1	1	1	2	1	0	1	0	1	1	1	1	1	1
+precorrin-4 C11-methyltransferase	0	0	1	0	1	1	0	0	1	1	1	2	1	0	1	0	1	1	1	1	1	1
+cobalamin biosynthesis protein CobW	0	0	0	0	0	1	0	0	0	1	1	1	1	2	1	1	1	1	1	1	1	1
+SSU ribosomal protein S1P	1	0	1	1	1	2	1	1	1	1	1	1	1	2	2	1	2	2	2	2	2	2
+3-isopropylmalate dehydratase, large subunit	1	2	0	1	1	1	2	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+Permease of the drug/metabolite transporter (DMT) superfamily	1	2	1	0	0	2	2	0	1	1	3	1	1	2	2	2	2	2	2	2	2	2
+dihydroxyacid dehydratase	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+DNA-directed RNA polymerase subunit beta'	0	0	0	0	0	1	0	0	1	0	1	2	1	1	1	1	1	1	1	1	1	1
+orotidine-5'-phosphate decarboxylase	1	0	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	2
+sulfate permease, SulP family	0	0	1	0	0	1	0	0	2	2	1	1	2	2	1	2	2	2	3	2	2	2
+starch phosphorylase	0	0	1	0	0	2	0	0	0	0	1	0	1	1	2	1	1	1	1	1	1	1
+PAS/PAC sensor signal transduction histidine kinase /multi-sensor signal transduction histidine kinase	1	0	1	2	0	1	1	0	1	1	1	0	0	1	1	1	2	1	1	1	1	1
+phosphoglucomutase	0	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+phenylalanyl-tRNA synthetase beta subunit	0	0	1	1	0	1	0	1	0	1	1	1	0	1	1	2	1	1	1	1	1	1
+cytochrome c oxidase subunit 1	0	1	1	1	1	0	0	1	1	1	1	1	1	0	2	1	1	1	1	1	1	1
+Excinuclease ABC subunit B	1	0	1	1	1	1	0	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+methylthioadenosine phosphorylase	1	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	4	1	1	1	1	1
+IMP cyclohydrolase /phosphoribosylaminoimidazolecarboxamide formyltransferase	0	1	0	2	0	1	0	0	0	2	1	1	1	1	1	1	1	1	1	1	1	1
+UDP-glucose:tetrahydrobiopterin glucosyltransferase	0	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	2	1	1	1	1
+chorismate synthase	1	1	1	1	0	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1
+glycogen operon protein	0	0	1	0	0	1	0	0	1	1	1	1	0	2	0	1	1	1	1	1	1	1
+alkaline phosphatase	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	2	2	2	1	1	1	2
+ketol-acid reductoisomerase	1	0	1	1	1	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+fructokinase	0	0	1	0	0	1	1	0	0	1	1	0	1	2	1	1	1	1	1	1	1	1
+LSU ribosomal protein L33P	0	0	1	0	0	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+SSU ribosomal protein S18P	1	0	1	1	1	1	1	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+protein of unknown function (DUF1825)	0	0	1	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+fructose-bisphosphate aldolase	0	0	0	1	1	2	1	0	0	2	2	2	2	2	2	2	2	2	2	2	2	1
+SSU ribosomal protein S12P	1	0	0	1	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+SSU ribosomal protein S19P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+Pentapeptide repeat-containing protein	0	0	2	0	3	3	0	0	3	2	4	1	2	4	3	3	4	4	4	5	4	4
+nitrogen regulatory protein P-II family	0	0	1	2	1	0	1	0	1	0	0	0	0	0	1	1	1	1	1	1	1	1
+PII interaction protein X	0	0	1	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+SSU ribosomal protein S7P	1	0	0	1	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+CP12 domain-containing protein	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+SSU ribosomal protein S13P	1	1	0	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+translation elongation factor 1A (EF-1A/EF-Tu)	1	0	0	1	2	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L27P	0	0	1	1	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+Uncharacterized conserved protein, Alpha-E superfamily	0	0	1	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3119)	0	0	1	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+trk system potassium uptake protein TrkA	0	0	1	0	0	1	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+thioredoxin reductase (NADPH)	1	0	2	0	0	2	1	0	1	1	1	0	2	1	2	1	2	2	2	2	2	2
+LSU ribosomal protein L5P	1	1	1	1	0	1	0	1	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L9P	1	0	1	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+Transglutaminase-like enzyme, putative cysteine protease	0	0	1	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+Uncharacterized membrane protein YphA, DoxX/SURF4 family	0	0	0	0	0	2	0	1	0	1	1	1	1	2	1	1	2	2	2	2	2	2
+biotin carboxylase	1	0	1	1	3	1	1	1	0	1	0	0	1	1	1	0	1	1	1	1	1	1
+ferredoxin, 2Fe-2S	0	0	1	0	0	1	0	0	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+preprotein translocase subunit SecG	0	0	1	0	0	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+protein of unknown function (DUF3067)	0	0	1	0	0	1	0	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1
+LSU ribosomal protein L16P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+single-strand binding protein	0	1	1	1	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+phosphoribosylformylglycinamidine synthase subunit I	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+photosystem II CP47 chlorophyll apoprotein	0	0	1	0	0	1	0	0	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+phosphoribosylformylglycinamidine synthase	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+Catechol 2,3-dioxygenase	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	2	1	1	1
+GTP-binding protein	0	0	2	2	0	2	3	0	2	2	2	2	3	1	3	2	3	3	3	3	3	3
+molecular chaperone DnaK	1	1	2	2	2	1	0	1	0	1	0	0	0	1	1	2	2	2	2	2	2	2
+Cystathionine beta-lyase family protein involved in aluminum resistance	0	0	1	0	0	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+cytochrome c oxidase subunit 2	0	1	1	1	1	0	0	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+peptide-methionine (S)-S-oxide reductase	1	0	1	2	1	1	1	1	2	2	1	2	0	1	1	2	2	2	2	2	2	2
+glucose-6-phosphate dehydrogenase assembly protein OpcA	0	0	1	0	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+pyrroline-5-carboxylate reductase	0	0	1	1	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+DNA repair protein RadA/Sms	0	0	1	0	0	1	0	0	0	3	1	1	0	0	1	0	1	1	1	1	1	1
+RNA polymerase nonessential primary-like sigma factor	1	1	1	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1
+DNA mismatch repair protein MutS2	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+protein of unknown function (DUF1823)	0	0	1	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+putative glutathione S-transferase	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+phosphoglycerate mutase	0	0	1	0	0	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+DNA gyrase subunit B	1	0	0	2	1	1	1	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Galactose mutarotase	0	0	1	0	1	1	0	0	0	0	1	0	1	1	2	1	1	1	1	1	1	1
+IMP dehydrogenase	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+4-hydroxy-3-methylbut-2-enyl diphosphate reductase	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+hydrogenobyrinic acid a,c-diamide synthase (glutamine-hydrolysing) /cobyrinate a,c-diamide synthase	0	0	1	0	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+signal peptide peptidase A. Serine peptidase. MEROPS family S49	0	1	1	1	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+transcription-repair coupling factor (superfamily II helicase)	0	0	1	1	0	1	0	0	0	1	2	0	1	0	1	1	1	1	1	1	1	1
+cell division inhibitor SepF	0	0	1	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+imidazole glycerol phosphate synthase subunit hisH	1	0	0	0	0	1	0	0	0	2	1	1	1	2	1	1	1	1	1	1	1	1
+Pimeloyl-ACP methyl ester carboxylesterase	1	3	4	1	2	3	0	0	1	2	4	0	4	3	3	2	4	4	4	4	4	3
+Holliday junction endonuclease RuvC	0	0	0	0	0	1	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase	1	0	1	1	0	1	1	0	1	1	1	0	0	1	1	1	1	1	1	1	1	1
+Di- and tricarboxylate transporter	0	0	1	1	0	1	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+tRNA threonylcarbamoyladenosine biosynthesis protein TsaE	1	0	1	1	1	1	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1
+peptide/nickel transport system permease protein	0	0	2	2	0	2	0	0	2	1	2	2	1	1	0	1	2	2	2	2	2	1
+phosphoadenylylsulfate reductase (thioredoxin)	0	0	1	0	0	1	0	0	1	1	0	1	1	0	1	1	1	1	1	1	1	1
+Trk-type K+ transport system, membrane component	0	0	1	0	0	1	1	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+lipid-A-disaccharide synthase	0	1	1	1	0	1	1	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+ABC-2 type transport system permease protein	0	0	3	0	0	2	0	0	1	1	3	1	1	2	3	3	3	3	3	3	3	3
+cysteine desulfurase / selenocysteine lyase	1	0	1	0	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1
+Uncharacterized conserved protein YgbK, DUF1537 family	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	2	1	1	1	1	1	1
+urease accessory protein	0	3	0	0	0	3	0	0	4	4	0	4	0	1	5	4	4	4	4	4	4	1
+cytochrome c oxidase assembly protein subunit 15	0	1	1	1	1	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+aspartoacylase	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+magnesium transporter	0	1	1	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1
+Glycosyltransferase involved in cell wall bisynthesis	3	3	2	5	4	7	3	3	2	2	3	4	2	2	4	3	6	10	4	5	3	9
+Methyltransferase domain-containing protein	1	1	3	3	3	3	1	0	3	1	4	2	3	4	4	5	6	6	5	4	5	8
+glycoside/pentoside/hexuronide:cation symporter, GPH family	0	0	1	1	0	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+Predicted dienelactone hydrolase	0	0	1	0	0	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+ornithine carbamoyltransferase	1	0	1	0	0	0	1	1	1	1	2	0	1	1	0	1	1	1	1	1	1	1
+peptide-methionine (R)-S-oxide reductase	2	0	0	1	0	1	1	0	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+LPS export ABC transporter protein LptC	0	0	1	0	0	1	0	0	0	1	1	1	1	1	1	0	1	1	1	1	1	1
+Dihydropteroate synthase	1	0	1	0	0	1	0	0	0	1	1	0	2	0	1	1	1	1	1	1	1	1
+thiazole-phosphate synthase	0	0	1	0	0	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+4-hydroxybenzoate solanesyltransferase	0	1	0	1	0	0	0	1	1	1	2	1	1	0	1	1	1	1	1	1	1	1
+translation elongation factor 2 (EF-2/EF-G)	1	0	0	1	2	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+peroxiredoxin Q/BCP	0	0	3	1	1	2	0	0	2	1	1	3	2	3	2	2	3	3	3	3	3	3
+ferredoxin	1	0	4	1	0	3	1	1	3	1	3	1	0	4	4	4	4	4	4	4	4	3
+serine hydroxymethyltransferase	0	0	1	1	1	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1
+16S rRNA (guanine(966)-N(2))-methyltransferase RsmD	0	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+glucose-6-phosphate 1-dehydrogenase	0	0	1	0	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+acyl-phosphate glycerol-3-phosphate acyltransferase	1	0	1	0	1	1	1	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+energy-coupling factor transport system permease protein	0	0	1	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+ABC-2 type transport system ATP-binding protein	1	1	3	0	1	1	3	0	1	1	3	1	1	1	2	2	2	3	2	2	2	2
+farnesyl-diphosphate synthase	1	1	1	0	0	0	1	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+tyrosyl-tRNA synthetase	0	1	1	1	1	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+glutamate-1-semialdehyde 2,1-aminomutase	0	0	0	1	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+transcriptional repressor NrdR	0	0	1	1	0	1	0	0	1	1	0	1	1	1	0	1	1	1	1	1	1	1
+4'-phosphopantetheinyl transferase superfamily protein	0	0	1	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+protoheme IX farnesyltransferase	1	1	1	1	1	0	0	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+hypothetical protein/Fe-S cluster assembly protein SufD	0	0	1	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1
+SAM-dependent methyltransferase, MidA family	1	0	0	0	0	1	0	1	1	2	1	1	1	0	0	1	1	1	1	1	1	1
+circadian clock protein KaiC	0	0	1	0	0	1	0	0	1	1	1	0	0	1	1	1	1	1	1	1	1	1
+5,10-methenyltetrahydrofolate synthetase	0	0	0	1	1	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1	1
+1,2-diacylglycerol 3-beta-glucosyltransferase	0	0	1	0	0	1	0	0	2	1	1	1	0	0	0	1	1	1	1	1	1	1
+WD-40 repeat-containing protein	0	0	1	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+DNA-directed RNA polymerase subunit beta	1	0	1	1	0	1	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1
+Cytochrome C oxidase, cbb3-type, subunit III	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+tRNA (cytidine/uridine-2'-O-)-methyltransferase	0	0	1	0	0	1	0	1	0	1	1	1	1	1	1	0	1	1	1	1	1	1
+tRNA/rRNA methyltransferase	0	1	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3086)	0	0	1	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+Cobalamin synthesis protein cobW C-terminal domain-containing protein	0	0	1	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+Delta-9 acyl-phospholipid desaturase	0	0	1	0	0	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+DNA ligase (NAD+)	1	0	1	0	0	2	0	0	1	1	2	1	1	1	0	2	2	3	2	2	2	2
+Protein of unknown function (DUF4090)	0	0	1	0	0	1	0	0	1	0	0	1	1	1	0	1	1	1	2	1	1	1
+xylulokinase	0	0	1	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+condensin subunit Smc	1	1	1	1	0	0	0	1	1	2	0	0	1	1	1	1	1	1	1	1	1	1
+phospholipase/carboxylesterase	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1	1
+competence/damage-inducible protein cinA	1	0	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+sulfate adenylyltransferase	0	0	1	0	0	1	0	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1
+2-dehydro-3-deoxyphosphogluconate aldolase / (4S)-4-hydroxy-2-oxoglutarate aldolase	0	0	1	0	0	1	0	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1
+methenyltetrahydrofolate cyclohydrolase /5,10-methylenetetrahydrofolate dehydrogenase (NADP+)	0	1	1	1	1	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF1257)	0	0	1	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+porphobilinogen synthase	0	0	1	0	0	1	1	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1
+ammonium transporter	0	2	0	1	0	1	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3155)	0	0	0	0	0	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+photosystem II PsbM protein	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+SSU ribosomal protein S10P	1	0	0	1	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L35P	0	0	1	0	1	1	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+SSU ribosomal protein S11P	0	1	0	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+cytochrome b6	1	0	1	1	0	1	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+ATP-dependent Clp protease, protease subunit	0	0	1	0	0	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+cytochrome b6-f complex subunit 4	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+transcription antitermination protein nusG	1	0	1	1	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1
+UDP-sulfoquinovose synthase	0	0	1	0	0	1	0	0	1	2	1	1	0	0	0	1	1	1	1	1	1	1
+photosystem I subunit 3	0	0	1	0	0	1	0	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3531)	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+circadian clock protein KaiB	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+LSU ribosomal protein L32P	0	0	1	0	0	1	0	0	0	1	1	0	1	1	1	0	1	1	1	1	1	1
+flavodoxin I	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+GTP-binding protein LepA	0	0	1	1	0	1	0	1	1	0	1	1	1	0	0	0	1	1	1	1	1	0
+4-hydroxy-3-methylbut-2-en-1-yl diphosphate synthase	1	1	0	1	0	0	0	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+transcriptional regulator, Crp/Fnr family	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+protoporphyrin IX magnesium-chelatase	0	0	0	0	0	2	0	0	1	2	1	2	0	1	2	2	2	2	2	2	2	2
+L-glutamine synthetase	1	0	0	0	0	0	0	1	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+septum site-determining protein MinD	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF2555)	0	0	1	0	0	1	0	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1
+Enoyl-[acyl-carrier-protein] reductase [NADH]	1	0	1	0	0	1	2	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+primary replicative DNA helicase	1	1	0	1	1	1	1	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+MtN3 and saliva related transmembrane protein	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+CopG-like RHH_1 or ribbon-helix-helix domain-containing protein, RHH_5	0	0	0	0	0	1	0	0	2	2	2	0	2	1	2	1	2	2	2	2	2	2
+homoserine O-succinyltransferase	0	0	0	0	1	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+RecA protein	1	0	1	1	0	1	1	0	0	0	1	0	0	0	1	1	1	1	1	1	1	0
+dCTP deaminase	0	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+thymidylate synthase (FAD)	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+hydroxymethylpyrimidine synthase	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2949)	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+pterin-4-alpha-carbinolamine dehydratase	0	1	0	1	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+HEAT repeat-containing protein	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+ATP synthase F0 subcomplex B' subunit	0	0	1	1	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	0	0	1	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+ATP synthase F1 subcomplex epsilon subunit	0	0	1	1	1	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+putative ABC transport system ATP-binding protein	0	2	1	2	1	2	1	0	0	1	1	1	1	0	2	1	2	2	2	2	2	1
+triosephosphate isomerase	0	0	1	1	0	1	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+O-acetylhomoserine sulfhydrylase	1	1	0	1	0	0	0	0	1	1	1	1	0	2	0	1	1	1	1	1	1	1
+ADP-ribose pyrophosphatase	0	0	1	0	0	2	1	0	1	1	0	1	0	0	1	1	1	1	1	1	1	2
+Alkaline and neutral invertase	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+cell division topological specificity factor MinE	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+uracil phosphoribosyltransferase	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1
+bacterial peptide chain release factor 3 (bRF-3)	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+glycine cleavage system H protein	0	0	1	0	1	1	0	0	0	1	1	1	0	0	1	1	1	1	1	1	1	1
+urea-binding protein	1	0	0	0	1	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+3-hydroxyacyl-[acyl-carrier-protein] dehydratase	1	1	1	2	0	1	2	1	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+Uncharacterized membrane protein YdjX, TVP38/TMEM64 family, SNARE-associated domain	0	0	1	0	0	1	0	0	1	1	0	1	1	0	0	1	1	1	1	1	1	1
+SPFH domain, Band 7 family protein	2	0	0	2	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2997)	0	0	0	0	0	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+F-type H+-transporting ATPase subunit b	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF565)	0	0	2	0	0	2	0	0	1	2	2	0	2	1	1	0	2	2	2	2	2	2
+ATP synthase F1 subcomplex delta subunit	0	0	1	1	0	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+histidine triad (HIT) family protein	0	0	1	1	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1	1
+zinc/manganese transport system substrate-binding protein	0	1	1	0	1	1	0	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+energy-coupling factor transport system ATP-binding protein	0	0	1	0	0	1	0	0	1	1	1	2	1	1	1	1	2	2	2	2	2	2
+Protein of unknown function (DUF3353)	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+proline iminopeptidase	0	0	1	1	0	1	0	0	1	0	1	1	1	0	0	1	1	1	1	1	1	1
+histidine kinase	0	0	1	0	1	1	1	0	1	2	2	1	1	1	2	3	3	3	2	3	3	3
+O-sialoglycoprotein endopeptidase	0	1	1	0	1	1	0	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1
+AhpC/TSA antioxidant enzyme	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+phosphoribosylamine--glycine ligase	0	1	1	1	1	1	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+Xaa-Pro aminopeptidase	1	0	1	1	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+Polyketide cyclase / dehydrase and lipid transport	0	0	1	0	0	1	0	0	2	2	1	1	1	0	1	2	2	2	2	2	2	2
+phosphate:acyl-[acyl carrier protein] acyltransferase	1	1	1	0	0	1	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+adenosylcobinamide-phosphate synthase	0	0	1	0	0	1	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+septum site-determining protein MinC	0	0	1	0	0	1	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+deoxyribodipyrimidine photo-lyase type I	0	2	1	1	0	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+Lysophospholipase L1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+lysyl-tRNA synthetase, class II	0	0	1	1	1	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+chorismate mutase	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+tRNA-(ms[2]io[6]A)-hydroxylase	0	0	1	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+precorrin-2/cobalt-factor-2 C20-methyltransferase	0	0	1	0	1	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Zn-dependent protease (includes SpoIVFB)	0	0	0	0	0	1	0	0	0	1	2	0	0	1	1	1	1	1	1	1	1	1
+glutamate--cysteine ligase, putative	0	0	1	0	1	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+2-octaprenyl-6-methoxyphenol hydroxylase	0	0	1	1	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+cobaltochelatase CobN subunit	0	0	1	0	1	2	0	0	0	2	1	1	1	1	1	1	2	2	2	2	2	2
+3-oxoacyl-[acyl-carrier-protein] reductase	1	3	0	8	4	0	4	3	1	1	1	1	1	0	1	1	1	2	3	1	1	1
+lycopene cyclase (CrtL-type)	1	0	0	0	0	0	0	1	0	2	2	3	1	1	1	2	2	2	2	2	2	2
+NADH dehydrogenase subunit L	1	1	1	0	0	1	2	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1
+membrane protein	0	0	1	0	0	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+23S rRNA m(2)A-2503 methyltransferase	0	0	0	1	1	1	0	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+cobalamin-5'-phosphate synthase	0	0	0	0	1	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+ATP-dependent Clp protease ATP-binding subunit ClpA	0	0	2	1	0	1	0	0	3	2	1	0	1	2	2	3	4	3	3	3	3	3
+5-(carboxyamino)imidazole ribonucleotide synthase	0	0	0	0	0	1	0	0	1	1	1	1	1	0	0	1	1	1	1	1	1	1
+Sugar or nucleoside kinase, ribokinase family	1	1	0	1	0	1	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L21P	0	0	1	1	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+muramoyltetrapeptide carboxypeptidase	0	0	0	0	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L1P	1	0	1	1	1	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1	1
+tRNA uridine 5-carboxymethylaminomethyl modification enzyme	0	1	0	1	1	1	0	1	1	1	1	1	0	0	1	1	1	1	1	1	1	1
+tRNA-guanine transglycosylase	0	1	0	0	1	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+adenylylsulfate kinase	0	0	1	0	0	1	1	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+SpoIID/LytB domain protein	0	0	2	0	0	2	0	0	2	1	2	1	0	1	1	2	2	2	2	2	2	2
+diaminopimelate decarboxylase	1	0	0	1	0	0	1	1	1	0	1	0	0	0	2	3	1	1	1	1	1	1
+methionyl-tRNA formyltransferase	0	1	1	1	0	1	1	1	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+NADH dehydrogenase	0	0	1	0	0	1	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1	1
+C-terminal processing peptidase-2. Serine peptidase. MEROPS family S41A	0	0	1	0	1	2	1	1	1	2	2	2	2	1	1	2	2	2	2	2	3	3
+exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase	0	0	0	1	1	1	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1
+lysine decarboxylase/arginine decarboxylase	0	0	1	0	0	0	0	0	1	1	1	0	2	0	1	0	1	1	1	1	1	1
+imidazoleglycerol-phosphate dehydratase	0	0	1	0	0	1	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+DNA polymerase	2	1	0	0	1	0	0	2	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+integral membrane protein, YkoY family	0	1	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+16S rRNA (uracil1498-N3)-methyltransferase	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+Sec-independent protein translocase TatC	0	0	1	1	0	1	0	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1
+FAD binding domain of DNA photolyase	0	1	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+L-threonylcarbamoyladenylate synthase	1	1	1	1	1	1	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+UDP-3-O-[3-hydroxymyristoyl] glucosamine N-acyltransferase	0	1	0	1	0	1	1	0	0	1	1	2	0	0	1	1	1	1	1	1	1	1
+anthranilate synthase, component I	0	1	2	0	1	2	1	0	0	1	1	0	1	1	1	1	2	2	2	2	2	2
+adenosylcobinamide kinase /adenosylcobinamide-phosphate guanylyltransferase	0	0	1	0	0	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1
+rod shape-determining protein MreC	1	0	1	0	1	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+Predicted component of the ribosome quality control (RQC) complex, YloA/Tae2 family, contains fibronectin-binding (FbpA) and DUF814 domains	0	0	1	0	0	1	0	0	1	1	1	1	1	0	0	0	1	1	1	1	1	1
+ATP synthase F1 subcomplex gamma subunit	0	0	1	1	1	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+selenophosphate synthase	0	0	0	0	1	1	1	0	1	1	0	1	1	0	1	1	1	1	1	1	1	1
+TIGR00303 family protein	0	0	1	0	0	1	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+ATP-dependent DNA helicase, Rep family	0	0	0	1	0	1	0	0	1	1	0	1	1	0	1	1	1	1	1	1	1	1
+3-dehydroquinate dehydratase	0	0	1	0	0	1	0	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+cysteine desulfuration protein SufE	1	0	0	0	0	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase	0	0	0	0	1	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+photosystem II S4 domain protein	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+PPOX class probable FMN-dependent enzyme, alr4036 family	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3084)	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+Hemolysin, contains CBS domains	0	0	1	2	0	2	1	0	1	1	2	1	0	2	2	2	2	2	2	2	2	2
+ribonuclease R	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+SSU ribosomal protein S5P	1	1	1	1	0	1	0	0	0	0	1	0	2	0	1	1	1	1	1	1	1	1
+D-3-phosphoglycerate dehydrogenase	3	1	1	1	2	1	3	1	1	0	1	0	0	1	1	1	1	1	1	2	1	1
+1,4-alpha-glucan branching enzyme	0	0	0	0	0	0	0	0	0	2	1	1	1	2	1	2	2	2	2	2	2	2
+phosphonate transport system substrate-binding protein	0	0	0	0	1	1	0	0	1	1	1	1	1	0	1	1	2	1	1	1	1	2
+tRNA pseudouridine synthase B	0	0	1	0	0	1	1	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+glycyl-tRNA synthetase alpha chain	0	1	1	0	1	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+DNA-binding transcriptional regulator, LysR family	0	0	1	0	0	1	1	0	0	1	1	1	1	0	0	1	1	1	1	1	1	1
+AhpC/TSA family protein	1	1	1	0	0	1	1	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+riboflavin synthase alpha chain	0	0	1	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+poly(A) polymerase	0	0	0	0	0	1	0	1	1	1	0	1	1	0	1	1	1	1	1	1	1	1
+TIGR00297 family protein	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+putative ATP-binding cassette transporter	1	1	1	0	0	1	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1	1
+release factor glutamine methyltransferase	1	1	1	1	0	1	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1	1
+putative oxidoreductase	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+acyl-[acyl-carrier-protein]--UDP-N-acetylglucosamine O-acyltransferase	0	1	1	1	1	1	1	0	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+outer membrane protein insertion porin family	0	0	1	1	0	1	1	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+RNAse Z	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+[LSU ribosomal protein L11P]-lysine N-methyltransferase	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+all-trans-8'-apo-beta-carotenal 15,15'-oxygenase	0	0	1	0	0	1	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+dTDP-4-amino-4,6-dideoxygalactose transaminase	1	3	1	0	2	1	1	2	1	3	1	1	0	1	2	3	4	2	3	1	1	3
+30S ribosomal protein 3	0	0	1	0	0	1	0	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+15,16-dihydrobiliverdin:ferredoxin oxidoreductase	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	2	1	1	1	1	1	1
+leucyl aminopeptidase	1	0	0	1	0	1	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1	1
+transketolase	0	0	1	1	1	1	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+asparaginase	0	0	1	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+AAA+-type ATPase, SpoVK/Ycf46/Vps4 family	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+urease subunit alpha	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+carboxypeptidase Taq	0	0	0	0	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+pyruvate dehydrogenase E2 component (dihydrolipoamide acetyltransferase)	2	1	0	1	1	1	3	3	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L19P	0	0	1	1	0	1	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1
+microcin-processing peptidase 2. Unknown type peptidase. MEROPS family U62	0	1	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+dihydrodipicolinate reductase	1	1	1	1	0	1	0	1	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+GTPase, G3E family	0	1	0	2	0	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+aspartate aminotransferase	3	0	0	0	2	0	0	1	1	1	1	1	1	0	1	1	1	1	1	1	1	1
+S-adenosylmethionine:tRNA ribosyltransferase-isomerase	0	0	0	1	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+Helix-turn-helix domain-containing protein	0	0	1	1	0	1	0	0	2	1	2	1	2	0	2	0	2	2	2	2	2	2
+molecular chaperone Hsp33	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1	1	1
+PmbA protein	0	0	1	0	1	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+YidC/Oxa1 family membrane protein insertase	0	0	1	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+urea ABC transporter membrane protein	2	0	0	0	4	2	2	2	2	1	0	2	0	2	2	2	2	2	2	2	2	2
+peptide/nickel transport system substrate-binding protein	0	0	0	1	0	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF1295)	0	0	1	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+Phosphopantothenate-cysteine ligase /Phosphopantothenoylcysteine decarboxylase	1	0	1	0	0	1	2	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1
+Protein of unknown function (DUF2973)	0	0	1	0	0	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+molecular chaperone HtpG	0	0	1	1	0	0	0	0	0	1	0	2	0	1	1	1	1	1	1	1	1	1
+homoserine dehydrogenase	1	0	0	1	1	1	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1
+DNA polymerase-3 subunit delta'	0	0	2	1	0	1	0	0	0	1	1	1	0	0	1	0	1	1	1	1	1	1
+deoxyribodipyrimidine photo-lyase family protein (cryptochrome)	0	0	1	1	0	1	2	0	1	0	1	1	1	0	0	1	1	1	1	1	1	1
+ATP-dependent Clp protease adaptor protein ClpS	0	0	1	1	0	1	0	0	0	1	2	2	1	1	2	1	2	1	2	2	2	2
+secondary thiamine-phosphate synthase enzyme	0	1	0	0	0	1	0	1	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+DNA primase	1	1	0	1	1	1	0	0	1	0	2	0	0	1	1	1	1	1	1	1	1	1
+ribosome-associated protein	0	0	3	1	0	3	0	1	1	2	2	1	1	2	1	3	3	3	3	3	3	3
+sugar fermentation stimulation protein A	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1	1
+myo-inositol-1(or 4)-monophosphatase	0	0	2	1	1	1	2	0	1	2	0	0	0	2	2	2	2	2	2	2	2	1
+ferredoxin--NADP+ reductase	0	0	1	1	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+SOS-response transcriptional repressor, LexA	0	1	1	1	0	0	1	0	1	1	1	0	1	1	0	1	1	1	1	1	1	1
+Dipeptidyl aminopeptidase/acylaminoacyl peptidase	0	0	1	1	0	1	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1	1
+GLTT repeat-containing protein	0	0	3	0	0	0	0	0	0	1	1	0	0	0	0	2	1	1	1	1	1	1
+protein of unknown function (DUF4335)	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+Predicted dehydrogenase	1	0	0	1	1	1	2	1	0	2	1	1	0	2	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2930)	0	0	1	0	0	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1
+NAD(P)-dependent dehydrogenase, short-chain alcohol dehydrogenase family	0	0	0	1	1	2	1	1	1	2	3	2	2	0	1	3	3	3	3	4	3	2
+iron(III) transport system permease protein	0	1	0	1	2	2	1	1	0	1	1	1	1	0	1	1	1	1	1	1	1	2
+Exodeoxyribonuclease III	0	1	0	0	1	1	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+phenylalanyl-tRNA synthetase, alpha subunit	0	0	0	1	1	0	0	1	0	0	0	0	1	2	1	1	1	1	1	1	1	1
+conserved hypothetical protein	1	0	2	0	0	3	0	1	1	2	2	1	0	2	2	1	4	3	3	3	4	4
+glutamine--fructose-6-phosphate transaminase	0	1	1	1	1	1	2	1	0	1	1	0	1	0	1	0	1	1	1	1	1	2
+DNA polymerase V	0	1	0	1	0	1	1	0	1	0	1	1	0	1	1	1	1	1	1	1	1	1
+deoxyribose-phosphate aldolase	0	0	0	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+ribulose-5-phosphate 3-epimerase	0	2	0	0	1	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+3-oxoacyl-[acyl-carrier-protein] synthase II	1	0	1	1	0	1	2	1	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+cob(I)yrinic acid a,c-diamide adenosyltransferase	0	0	1	0	0	3	0	0	0	0	3	1	1	2	3	3	3	3	3	3	3	3
+DNA replication and repair protein RecO	0	0	0	0	0	1	0	0	1	0	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3038)	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3386)	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+Phosphoenolpyruvate carboxylase, type 1	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+photosystem I subunit 7	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	0	1	1	1	1	1	1
+ATP synthase F0 subcomplex C subunit	0	0	1	1	0	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+BMC domain-containing protein	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+LSU ribosomal protein L34P	0	0	1	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+photosystem II PsbJ protein	0	0	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+cysteine synthase	0	0	1	0	1	2	0	0	1	1	1	2	1	0	0	1	2	2	2	2	2	2
+photosystem I subunit 4	0	0	1	0	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+photosystem I subunit 10	0	0	1	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+ATP synthase F0 subcomplex A subunit	1	1	1	1	0	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+ferredoxin protochlorophyllide reductase subunit L	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+ribulose 1,5-bisphosphate carboxylase large subunit	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+ribulose 1,5-bisphosphate carboxylase small subunit	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+photosystem II cytochrome b559 subunit alpha	0	0	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+SSU ribosomal protein S8P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+bacterial nucleoid protein Hbs	2	2	0	2	2	1	0	0	1	0	0	1	0	1	0	1	1	1	1	1	1	1
+Tetratricopeptide repeat-containing protein	0	1	5	2	8	6	0	1	2	5	3	1	1	3	5	7	6	6	7	8	4	6
+Protein of unknown function (DUF3136)	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+DNA-directed RNA polymerase subunit omega	1	0	1	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+phosphoribulokinase	0	0	0	0	0	1	0	0	0	1	1	1	0	0	1	1	1	1	1	1	1	1
+sodium/proton antiporter NhaS3, CPA2 family	0	0	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	0
+LSU ribosomal protein L13P	1	1	0	1	1	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L24P	1	0	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+NADH dehydrogenase subunit A	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+fatty aldehyde-generating acyl-ACP reductase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+urease subunit gamma	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	0
+photosystem I subunit 11	0	0	1	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+YlqD protein	0	0	0	0	0	1	0	0	1	0	1	1	1	0	0	1	1	1	1	1	1	1
+SSU ribosomal protein S15P	1	0	0	0	0	1	1	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+photosystem II oxygen-evolving enhancer protein 1	0	0	1	0	0	1	0	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1
+LSU ribosomal protein L2P	1	0	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+preprotein translocase subunit SecE	0	0	1	0	0	1	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+carboxysome peptide A	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+LSU ribosomal protein L20P	0	0	1	1	1	1	0	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF2834)	0	0	1	0	0	1	0	0	1	0	2	1	1	1	0	2	1	1	1	1	1	1
+Protein of unknown function (DUF3764)	0	0	2	0	0	2	0	0	0	0	1	1	1	0	3	2	4	2	2	2	4	4
+photosystem I P700 chlorophyll a apoprotein A1	0	0	0	0	0	1	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1
+carboxysome peptide B	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+photosystem I subunit 2	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+photosystem I P700 chlorophyll a apoprotein A2	0	0	0	0	0	1	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1
+chorismate lyase	0	0	0	0	0	1	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+urea ABC transporter ATP-binding protein	1	0	0	0	0	2	1	1	2	0	0	2	0	2	2	2	2	2	2	2	2	2
+SOS response UmuD protein. Serine peptidase. MEROPS family S24	0	1	0	1	0	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+AbrB-like transcriptional regulator	0	0	0	0	0	0	0	0	1	2	1	0	1	1	1	1	2	2	2	2	2	2
+uridylate kinase	0	0	0	1	0	1	1	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3104)	0	0	1	0	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+GAF domain-containing protein	0	0	1	0	0	1	0	0	0	2	1	0	0	0	0	1	1	1	1	1	1	1
+nif11-like leader peptide domain-containing protein	0	0	1	0	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+Iron-binding apoprotein IscA	1	0	1	2	1	1	0	1	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+inorganic pyrophosphatase	0	0	0	0	0	2	0	0	0	0	2	2	2	0	2	2	2	2	2	2	2	1
+sigma 54 modulation protein /SSU ribosomal protein S30P	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+XTP/dITP diphosphohydrolase	1	1	1	1	0	3	0	1	2	3	1	0	0	1	2	3	3	3	3	3	3	3
+LSU ribosomal protein L6P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Single-stranded DNA-binding protein	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3172)	0	0	1	0	0	1	0	0	0	1	1	1	1	0	0	0	1	1	1	1	1	1
+Adenylosuccinate synthetase	1	1	0	1	0	1	1	0	0	1	1	1	1	0	1	1	1	1	1	1	1	0
+protein translocase subunit secY/sec61 alpha	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Uncharacterized conserved protein YggT, Ycf19 family	0	0	1	0	0	1	0	0	0	1	0	0	1	1	1	0	1	1	1	1	1	1
+LSU ribosomal protein L18P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+zinc/manganese transport system ATP-binding protein	0	1	1	0	1	1	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+NADH dehydrogenase subunit D	0	1	1	0	0	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+peptidylprolyl isomerase/FKBP-type peptidyl-prolyl cis-trans isomerase FkpA	0	1	1	0	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+nicotinate-nucleotide adenylyltransferase	0	0	1	0	0	1	0	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+methionine aminopeptidase, type I	1	1	0	1	0	1	1	1	0	1	1	1	0	0	1	1	1	1	1	1	1	1
+chromosomal replication initiator protein DnaA	1	0	0	1	0	1	1	1	0	1	2	0	0	1	0	1	1	1	1	1	1	1
+conserved hypothetical protein, TIGR03894 family	0	0	1	0	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+BirA family transcriptional regulator, biotin operon repressor / biotin-[acetyl-CoA-carboxylase] ligase	0	1	1	1	0	2	0	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1
+TIGR04168 family protein	0	0	0	0	0	0	0	0	1	1	1	1	1	0	0	1	1	1	1	1	1	1
+DNA-3-methyladenine glycosylase	0	0	1	0	0	1	0	0	1	1	1	0	1	0	0	0	1	1	1	1	1	1
+5-(carboxyamino)imidazole ribonucleotide mutase	0	0	1	1	1	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+Uncharacterized protein	0	0	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+Mg-protoporphyrin IX monomethyl ester (oxidative) cyclase	0	0	1	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+NAD(P) transhydrogenase subunit alpha	0	0	2	2	0	2	0	2	0	0	2	0	2	0	2	0	3	2	2	2	2	2
+Protein of unknown function (DUF3326)	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3493)	0	0	0	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+precorrin-6A/cobalt-precorrin-6A reductase	0	0	0	0	1	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+NADPH-protochlorophyllide oxidoreductase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+putative N6-adenine-specific DNA methylase	0	0	1	0	0	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+sirohydrochlorin cobaltochelatase	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1
+tRNA(adenine34) deaminase	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+ATP-binding cassette, subfamily F, member 3	0	0	1	0	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+Adenylate kinase	1	1	1	1	1	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Isoleucyl-tRNA synthetase	0	0	1	1	1	1	0	0	1	1	1	0	0	1	0	0	1	1	1	1	1	1
+ribonuclease D	1	0	1	0	1	1	0	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+phospholipid/cholesterol/gamma-HCH transport system ATP-binding protein	0	0	0	0	0	1	1	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+FAD/FMN-containing dehydrogenase	0	0	1	0	0	0	0	0	1	2	2	0	3	1	0	1	2	2	2	2	2	2
+6-phosphogluconate dehydrogenase (decarboxylating)	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+aspartate carbamoyltransferase	1	0	1	0	1	2	1	0	1	1	1	0	1	0	0	0	2	1	1	1	1	2
+HAD superfamily phosphatase	0	0	0	0	0	2	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1	2
+long-chain acyl-CoA synthetase	1	0	0	2	2	1	1	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+DNA ligase-1	0	0	0	1	0	1	0	0	2	1	1	2	1	0	1	2	2	2	2	2	2	2
+serine protease, S1-C subfamily, contains C-terminal PDZ domain	1	0	1	2	2	2	0	0	1	1	1	0	1	1	2	2	2	2	2	2	2	2
+tRNA nucleotidyltransferase (CCA-adding enzyme)	1	0	1	0	0	1	0	0	0	1	0	1	1	0	1	0	1	1	1	1	1	1
+3-dehydroquinate synthase	0	0	0	1	1	1	0	1	1	1	1	0	1	0	0	1	1	2	1	1	1	1
+ferredoxin protochlorophyllide reductase subunit N	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+hydroxymethylbilane synthase	0	1	0	0	1	1	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Predicted membrane protein (DUF2232)	0	0	1	0	0	1	0	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1
+Phytoene dehydrogenase-related protein	1	0	1	0	0	1	0	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+ribonuclease P protein component	0	0	1	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+phosphonate transport system ATP-binding protein	0	0	0	0	1	1	0	0	1	0	1	1	1	0	1	1	2	1	1	1	1	2
+Glutamate or tyrosine decarboxylase	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+plastoquinol oxidase immutans	0	0	1	0	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+sigma-B regulation protein RsbU (phosphoserine phosphatase)	0	0	1	0	0	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+ribonuclease E	0	0	0	1	1	0	0	1	0	0	1	1	2	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2811)	0	0	1	0	0	1	0	0	1	2	2	1	1	1	1	1	2	2	2	2	2	2
+3-isopropylmalate dehydrogenase	0	1	0	1	1	1	1	0	0	1	1	1	0	0	1	1	1	1	1	1	1	1
+thymidylate kinase	0	1	1	1	1	1	0	0	0	1	1	1	0	0	1	0	1	1	1	1	1	1
+phosphatidate cytidylyltransferase	0	1	1	1	0	0	1	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1
+Cu2+-exporting ATPase	0	0	1	0	1	1	0	0	0	1	1	1	0	0	1	0	1	1	1	1	1	1
+cysteine desulfurase	0	0	1	1	2	2	0	0	0	2	1	1	0	2	1	0	2	2	2	2	2	3
+Carboxysome shell peptide mid-region	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+bacterial translation initiation factor 2 (bIF-2)	1	0	0	0	0	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+histidinol dehydrogenase	1	0	0	0	1	1	0	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+cell division protein FtsI (penicillin-binding protein 3)	1	0	0	1	1	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+6-phosphogluconolactonase	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3181)	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	0	1	1	1	1	1	1
+Molecular chaperone DnaK (HSP70)	0	0	1	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+Nucleoside-diphosphate-sugar epimerase	2	1	1	1	1	1	1	1	2	2	1	1	1	3	0	3	4	4	3	4	3	3
+3-isopropylmalate dehydratase, small subunit	0	1	0	1	0	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+guanylate kinase	1	0	1	0	0	1	1	1	0	1	1	1	1	0	0	0	1	1	1	1	1	1
+NADH dehydrogenase subunit B	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+argininosuccinate lyase	1	0	1	0	0	1	0	1	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+Apolipoprotein N-acyltransferase	0	0	1	1	1	0	1	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+phosphate ABC transporter ATP-binding protein, PhoT family	1	0	0	0	0	0	1	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+Predicted RNA-binding protein, contains PUA-like domain	0	0	1	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+precorrin-3 methyltransferase	0	0	0	0	1	1	0	0	1	0	0	0	1	0	2	1	1	1	1	1	1	1
+Pterin 4 alpha carbinolamine dehydratase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+nickel superoxide dismutase	0	0	1	0	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+Rubredoxin	0	0	0	1	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+phosphoglycerate kinase	0	0	1	1	1	1	1	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+LSU ribosomal protein L15P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2808)	0	0	1	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+carboxysome shell carbonic anhydrase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+conserved hypothetical protein, cofD-related	0	0	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+NAD(P)H-hydrate epimerase	1	0	1	1	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+probable phosphoglycerate mutase	0	0	0	1	0	1	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+sucrose phosphorylase	0	0	0	0	0	1	0	0	1	2	0	1	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF1230)	0	0	1	0	0	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+PH domain-containing protein	0	0	1	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+alanine-glyoxylate aminotransferase apoenzyme	0	0	0	1	2	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1	1
+coproporphyrinogen oxidase	1	0	1	1	0	1	1	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+prolyl-tRNA synthetase	1	1	0	0	0	1	1	0	0	0	1	1	2	0	1	1	1	1	1	1	1	0
+NAD+ synthase (glutamine-hydrolysing)	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+replication restart DNA helicase PriA	0	0	0	1	0	1	1	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+ribokinase	0	0	1	0	1	1	0	0	1	0	1	0	0	1	0	1	1	1	1	1	1	1
+uncharacterized protein	0	0	1	0	0	2	0	0	0	1	2	1	0	1	2	2	2	2	2	2	2	2
+16S rRNA (cytosine1402-N4)-methyltransferase	1	1	1	1	0	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+reactive intermediate/imine deaminase	0	0	0	0	2	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+glutamyl-tRNA synthetase	0	1	1	0	2	1	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1
+Complex I intermediate-associated protein 30 (CIA30)	0	0	0	0	1	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3153)	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+quinolinate synthetase	1	0	0	0	0	0	0	0	1	1	1	1	1	0	0	1	1	1	1	1	1	1
+LSU ribosomal protein L10P	1	0	1	1	1	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1
+Sporulation protein YlmC, PRC-barrel domain family	0	0	1	0	0	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1	1
+putative ABC transport system permease protein	0	0	0	2	0	1	0	0	0	2	1	1	1	1	1	2	2	2	2	2	2	1
+lipoic acid synthetase	0	0	2	1	0	0	1	0	0	0	2	1	1	0	1	2	2	2	2	2	2	2
+ATP adenylyltransferase	0	0	1	0	0	1	0	0	0	0	1	1	0	1	1	0	1	1	1	1	1	1
+peptidylprolyl isomerase	0	2	2	1	0	1	0	1	1	1	1	0	1	1	0	2	2	2	2	2	2	2
+isocitrate dehydrogenase (NADP)	0	0	1	1	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+NusA antitermination factor	1	0	0	0	0	1	1	1	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+protein of unknown function (DUF1818)	0	0	1	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+two component transcriptional regulator, LuxR family	0	0	1	0	1	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+Protein of unknown function (DUF3464)	0	0	0	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+phycoerythrin-associated linker protein	0	0	0	0	0	1	0	0	1	1	0	1	1	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF938)	0	0	1	0	0	1	0	0	1	1	0	0	0	0	0	0	3	1	1	1	1	1
+peptide deformylase	0	1	1	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1	1	1
+phycoerythrin beta chain	0	0	0	0	0	1	0	0	1	1	0	1	1	0	0	1	1	1	1	1	1	1
+Uncharacterized conserved protein YciI, contains a putative active-site phosphohistidine	0	0	1	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+DNA polymerase III, alpha subunit	0	1	0	1	1	1	1	0	1	0	1	0	0	1	0	1	1	2	1	1	1	1
+cystathionine gamma-synthase	0	1	0	0	1	2	0	0	2	0	2	1	2	0	0	2	2	2	2	2	2	2
+pyruvate dehydrogenase E1 component alpha subunit	0	0	1	0	0	0	2	0	0	0	1	1	0	2	1	0	1	1	1	2	1	1
+16S rRNA (guanine527-N7)-methyltransferase	0	1	1	1	1	0	0	1	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+sulfite reductase (ferredoxin)	0	0	0	0	0	0	0	0	0	2	1	1	1	0	1	0	1	1	1	1	1	1
+heme oxygenase	0	0	1	0	0	1	0	0	0	0	1	0	0	2	1	1	1	1	1	1	1	0
+Holliday junction DNA helicase subunit RuvA	0	0	0	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1	1
+pantoate ligase / cytidylate kinase	1	1	1	1	1	1	1	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+NADH dehydrogenase subunit C	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+glutamate N-acetyltransferase	1	0	2	0	1	0	0	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+lipoyl(octanoyl) transferase	0	1	0	1	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Choline dehydrogenase	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	0	1	1	1	1	1	1
+glutamyl-tRNA reductase	0	0	0	1	1	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+LysM domain-containing protein	0	0	1	1	0	1	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3318)	0	0	1	0	0	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+hydroxymethylpyrimidine/phosphomethylpyrimidine kinase	1	1	1	0	0	1	0	0	0	0	1	1	1	0	0	1	1	1	1	1	1	1
+2-isopropylmalate synthase	1	1	0	1	1	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+tRNA (5-methylaminomethyl-2-thiouridylate)-methyltransferase	0	1	1	1	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+thiaminase (transcriptional activator TenA)	0	0	1	0	0	1	0	0	0	0	1	1	1	0	0	1	1	1	1	1	1	1
+orotate phosphoribosyltransferase	0	0	0	0	0	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1
+thiamine-phosphate kinase	0	1	1	1	0	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+signal peptidase I Serine peptidase. MEROPS family S26A	0	0	0	1	0	1	0	0	0	0	2	1	2	0	2	2	2	2	2	2	2	2
+N-acetylglutamate kinase	0	0	0	0	0	1	0	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+methionine synthase (B12-dependent)	0	0	1	0	2	1	0	0	0	0	1	1	0	1	1	0	1	1	1	1	1	1
+23S rRNA (pseudouridine1915-N3)-methyltransferase	0	0	0	1	0	1	0	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+pyruvate kinase	0	0	0	1	2	1	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+ribosomal-protein-alanine N-acetyltransferase	0	0	1	1	0	1	1	0	1	0	1	1	1	1	1	2	2	2	2	2	2	2
+haloacid dehalogenase superfamily, subfamily IA, variant 3 with third motif having DD or ED	0	0	1	0	1	2	1	0	0	1	1	0	1	0	1	0	1	1	1	1	1	2
+Ser-tRNA(Thr) hydrolase /threonyl-tRNA synthetase	0	0	0	1	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+CTP synthase	0	0	0	1	0	1	1	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+coproporphyrinogen III oxidase, anaerobic	0	0	1	0	0	1	0	0	1	0	1	1	0	0	0	1	1	1	1	1	1	1
+fatty aldehyde decarbonylase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+urease subunit beta	0	1	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	0
+3,4-dihydroxy-2-butanone 4-phosphate synthase /GTP cyclohydrolase II	0	0	1	1	1	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+cytochrome c biogenesis protein	0	0	1	0	0	0	0	0	2	0	1	0	0	0	1	1	1	1	1	1	1	1
+phospholipid/cholesterol/gamma-HCH transport system substrate-binding protein	0	0	0	0	0	1	0	0	1	1	0	1	0	0	1	1	1	1	1	1	1	1
+GDP-L-fucose synthase	0	0	0	0	1	0	1	1	1	0	0	1	0	1	1	1	2	1	1	1	1	2
+Predicted arabinose efflux permease, MFS family	0	0	2	1	0	2	0	0	1	1	1	0	0	1	1	1	2	2	2	2	2	2
+DNA-(apurinic or apyrimidinic site) lyase	1	0	1	1	0	1	1	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF2996)	0	0	1	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2862)	0	0	2	0	0	2	0	0	1	0	2	1	0	1	1	1	2	2	2	2	2	2
+putative peptidoglycan lipid II flippase	1	1	0	1	1	1	0	1	0	0	1	1	1	1	1	0	1	1	1	1	1	1
+phosphoribosylformylglycinamidine cyclo-ligase	1	0	1	1	0	1	1	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Mg-protoporphyrin IX methyltransferase	0	0	1	0	0	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+DNA replication and repair protein RecF	0	0	1	1	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+pyrimidine operon attenuation protein / uracil phosphoribosyltransferase	0	0	1	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+protein tyrosine phosphatase	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+aldehyde dehydrogenase (NAD+)	1	4	1	3	3	1	2	1	0	0	0	1	1	1	0	1	1	1	1	1	1	1
+L-aspartate oxidase	0	0	0	0	0	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1	1	1
+folate-binding protein YgfZ	0	0	0	0	0	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1	1
+4-alpha-glucanotransferase	0	0	1	0	0	0	0	0	1	1	1	0	1	0	1	0	1	1	1	1	1	1
+glucose-1-phosphate adenylyltransferase	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF4101)	0	0	1	0	0	0	0	0	0	0	1	1	0	1	0	2	1	1	1	1	1	1
+TatD DNase family protein	1	1	0	0	0	1	0	0	1	0	1	0	1	0	1	1	1	1	1	1	1	1
+Ycf66 protein N-terminus	0	0	1	0	0	1	0	0	0	1	0	0	1	1	1	0	1	1	1	1	1	1
+ferredoxin protochlorophyllide reductase subunit B	0	0	0	0	0	1	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+putative radical SAM enzyme, TIGR03279 family	0	0	1	0	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3529)	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+ribose-5-phosphate isomerase	0	0	0	1	0	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1	1
+phycoerythrobilin:ferredoxin oxidoreductase	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+glutamate 5-kinase	0	0	0	0	0	1	1	0	0	1	1	1	0	0	1	1	1	1	1	1	1	1
+Putative Holin-X, holin superfamily III	0	0	1	0	0	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+S-adenosylmethionine decarboxylase	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+hydroxyacylglutathione hydrolase	0	0	0	0	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+Glycine zipper 2TM domain-containing protein	0	0	0	0	0	1	0	0	1	0	1	0	0	1	1	1	1	1	1	1	2	1
+3-oxoacyl-[acyl-carrier-protein] synthase III	0	0	0	1	1	1	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+cytochrome c oxidase subunit 3	1	1	0	1	2	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1	1	1
+Outer membrane protein TolC	0	0	1	1	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+imidazole glycerol phosphate synthase subunit hisF	0	0	1	0	0	2	0	0	2	1	2	2	0	1	0	1	2	2	2	2	2	1
+PsbN protein	0	0	0	0	0	1	0	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1
+photosystem II CP43 chlorophyll apoprotein	0	0	1	0	0	1	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+photosystem II P680 reaction center D2 protein	0	0	1	0	0	1	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+aminoacyl-tRNA synthetase CAAD domain-containing protein	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L23P	1	0	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+photosystem II cytochrome b559 subunit beta	0	0	0	0	0	1	0	0	1	1	0	1	0	0	2	2	1	2	1	2	2	1
+Protein of unknown function (DUF2839)	0	0	2	0	0	2	0	0	0	1	1	0	0	1	4	4	4	3	4	4	4	3
+voltage-gated potassium channel	0	0	0	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+peroxiredoxin (alkyl hydroperoxide reductase subunit C)	0	0	1	0	0	1	0	0	0	1	0	0	1	0	1	0	1	1	1	1	1	1
+LSU ribosomal protein L28P	0	0	1	1	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+LSU ribosomal protein L12P	1	0	1	1	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+TIGR03643 family protein	1	0	1	1	0	1	1	0	1	0	1	1	0	0	0	0	1	1	1	1	1	0
+glutaredoxin 3	1	0	1	1	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+SSU ribosomal protein S3P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+putative membrane protein	0	1	0	0	1	2	1	0	0	2	1	0	0	1	0	2	2	2	2	2	2	2
+Uncharacterized conserved protein, DUF1499 family	0	0	0	0	1	2	0	0	1	0	0	1	1	1	1	2	2	2	2	2	2	2
+bacterial translation initiation factor 1 (bIF-1)	1	0	1	1	0	1	0	1	0	0	1	0	1	0	1	0	1	1	1	1	1	1
+dihydrodipicolinate synthase	1	1	0	1	2	1	0	0	0	0	1	1	0	0	0	2	1	1	1	1	1	1
+Protein of unknown function (DUF3285)	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+ribosomal large subunit pseudouridine synthase D	1	2	1	1	1	1	1	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+anthranilate synthase, component II	0	1	1	0	0	1	1	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+chlorophyll synthase	0	0	1	0	0	1	0	0	1	0	1	1	0	0	0	0	1	1	1	1	1	1
+ribosome recycling factor	0	1	0	1	0	1	1	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+SSU ribosomal protein S17P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+Quinol monooxygenase YgiN	0	0	1	0	0	1	0	0	0	0	1	1	2	0	1	1	0	1	1	2	1	2
+Fur family transcriptional regulator, ferric uptake regulator	1	0	0	1	0	1	0	2	0	1	1	2	0	1	1	2	2	2	2	2	2	2
+LSU ribosomal protein L3P	1	0	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+pyruvate dehydrogenase E1 component beta subunit	0	2	0	0	1	1	2	0	0	0	0	1	0	1	1	1	1	1	1	2	1	1
+mannose-1-phosphate guanylyltransferase	0	0	0	0	2	1	0	0	1	1	2	1	0	1	0	2	2	2	2	2	2	2
+dephospho-CoA kinase	0	1	1	1	0	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+indole-3-glycerol phosphate synthase	0	1	1	0	1	0	1	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+1,4-dihydroxy-2-naphthoate octaprenyltransferase	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+iron(III) transport system ATP-binding protein	0	5	1	2	7	4	6	1	1	1	0	1	0	0	0	2	2	1	2	2	2	2
+Protein of unknown function (DUF3143)	0	0	1	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+translation elongation factor P (EF-P)	0	0	1	1	1	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+Ras superfamily GTP-binding protein YlqF	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+Protein of unknown function (DUF3146)	0	0	0	0	0	1	0	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1
+SSU ribosomal protein S14P	1	1	1	1	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+Protein of unknown function (DUF3252)	0	0	1	0	0	1	0	0	0	1	1	0	1	0	1	0	1	1	1	1	1	0
+ATP-dependent Lon protease	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF1997)	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+chromosome partitioning protein	0	0	1	0	0	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+cell division protein FtsZ	1	1	0	1	1	2	1	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1
+GTP cyclohydrolase I	0	0	0	1	1	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+adenosylmethionine-8-amino-7-oxononanoate aminotransferase	0	1	1	0	1	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+tRNA (guanosine-2'-O-)-methyltransferase	0	0	1	0	0	1	0	0	1	0	1	1	1	0	0	0	1	1	1	1	1	0
+zeta-carotene desaturase /three-step phytoene desaturase	0	0	1	0	0	1	0	0	0	1	0	1	1	0	0	0	1	1	1	1	1	1
+geranylgeranyl reductase family	0	1	0	0	0	1	0	1	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+4-hydroxythreonine-4-phosphate dehydrogenase	1	0	1	0	1	0	1	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+arsenate reductase	0	0	0	0	1	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	0
+transferase 2, rSAM/selenodomain-associated	0	0	0	0	0	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+Uncharacterized conserved protein YacL, contains PIN and TRAM domains	0	0	1	0	0	1	0	0	1	0	0	1	0	0	0	1	1	1	1	1	1	1
+16S rRNA processing protein RimM	0	0	1	1	0	1	0	0	0	1	1	0	1	0	1	0	1	1	1	1	1	0
+ribosome-binding factor A	1	0	0	0	0	1	0	1	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+glutathione S-transferase	0	0	0	3	0	2	0	0	1	3	2	1	0	1	0	3	3	3	3	3	3	3
+valyl-tRNA synthetase	0	0	0	1	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+O-succinylbenzoate synthase	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+malonyl-CoA O-methyltransferase	0	0	1	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+1-deoxy-D-xylulose-5-phosphate synthase	1	1	0	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1	1	1
+glycerol dehydrogenase	0	0	1	0	0	0	0	0	1	1	1	0	0	0	1	0	1	1	1	1	1	1
+O-succinylbenzoic acid--CoA ligase	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+1,4-dihydroxy-2-naphthoyl-CoA hydrolase	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+aminopeptidase N	0	0	2	1	0	2	0	0	0	0	0	0	0	1	2	0	3	2	2	2	2	2
+glycine oxidase	1	1	1	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+molecular chaperone GrpE	1	1	0	1	1	1	0	1	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+ATP phosphoribosyltransferase regulatory subunit	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+ATP synthase protein I	0	0	1	0	0	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1
+Fructosamine-3-kinase	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+phosphoribosylanthranilate isomerase	0	0	0	1	1	1	1	1	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+Macrophage migration inhibitory factor (MIF)	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+cytosine deaminase	0	0	0	0	1	0	0	0	0	1	1	0	2	0	0	1	1	1	1	1	1	1
+CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase	1	0	0	2	1	1	1	1	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+histidinol-phosphate aminotransferase	1	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+malate dehydrogenase (quinone)	0	0	2	0	0	0	0	0	1	0	1	1	1	0	0	0	1	1	1	1	1	0
+iron(III) transport system substrate-binding protein	0	0	1	1	2	2	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	2
+glucosylglycerol phosphatase	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+lipopolysaccharide export system ATP-binding protein	1	0	0	1	0	0	1	1	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+lactoylglutathione lyase	0	0	0	0	1	0	0	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1
+tRNA dimethylallyltransferase	1	0	0	1	1	2	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF721)	0	0	1	0	0	1	0	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1
+DnaJ C terminal domain-containing protein	0	1	1	0	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+D-Ala-D-Ala carboxypeptidase. Metallo peptidase. MEROPS family M15B	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+molecular chaperone DnaJ	1	1	1	1	2	2	0	1	0	2	0	1	1	1	0	1	3	2	2	2	2	2
+SNARE associated Golgi protein	0	0	0	0	0	1	1	1	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+ribonuclease HI	1	0	1	0	1	1	0	1	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+ketopantoate hydroxymethyltransferase	1	0	1	0	0	1	0	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3593)	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Excinuclease ABC subunit C	1	0	0	1	0	2	0	1	0	1	0	1	0	1	0	0	1	1	1	1	1	1
+radical SAM/Cys-rich domain-containing protein	0	0	0	0	0	0	0	0	0	1	1	1	0	1	0	1	1	1	1	1	1	1
+NAD(P) transhydrogenase subunit beta	0	0	1	1	0	1	0	1	0	0	1	0	1	0	1	0	1	1	1	1	1	1
+RNase HII	1	1	0	1	0	0	0	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+tRNA modification GTPase trmE	0	1	1	1	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+Helix-hairpin-helix domain-containing protein	0	0	0	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+dolichol-phosphate mannosyltransferase	1	1	0	1	1	1	0	2	1	0	1	0	1	1	1	2	2	2	2	1	1	2
+metal dependent phosphohydrolase	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+probable rRNA maturation factor	1	0	1	1	1	1	1	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+seryl-tRNA synthetase	0	1	1	1	1	0	0	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1
+NlpC/P60 family protein	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Beta-lactamase enzyme family protein	0	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+GMP synthase (glutamine-hydrolyzing)	0	0	0	1	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+NAD(P)H-quinone oxidoreductase subunit M	0	0	1	0	0	1	0	0	0	1	0	1	1	0	0	0	1	1	1	1	1	1
+DnaJ domain-containing protein	0	0	1	0	1	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+L-cysteine/cystine lyase	0	0	0	0	0	1	0	0	1	0	1	1	1	0	0	1	1	1	1	1	1	0
+arginyl-tRNA synthetase	0	1	1	1	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+GUN4-like	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3110)	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+Acetyltransferase (GNAT) family protein	0	0	0	0	0	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+pyridoxine 4-dehydrogenase	0	0	1	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+bacterial peptide chain release factor 2 (bRF-2)	0	0	1	1	0	1	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+isochorismate synthase	0	0	1	0	1	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+uridine kinase	0	0	0	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+NAD(P)H-quinone oxidoreductase subunit N	0	0	1	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+glucokinase	1	0	0	1	1	0	0	0	0	0	0	0	1	1	2	1	1	1	1	1	1	1
+SprT-like family protein	0	0	0	0	0	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1	1
+transaldolase	0	0	0	1	0	1	1	1	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+cytochrome c-type biogenesis protein CcsB	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+Uncharacterized conserved protein YbjT, contains NAD(P)-binding and DUF2867 domains	0	0	1	0	0	1	0	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1
+ribonucleotide reductase, class II	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	0	1	1	1	1	1	1
+LSU ribosomal protein L4P	1	0	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+NADH dehydrogenase subunit N	1	1	1	0	0	1	0	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1
+dethiobiotin synthase	0	0	1	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+diacylglycerol kinase (ATP)	0	0	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+Nucleoside 2-deoxyribosyltransferase	0	0	0	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Phosphomannomutase	0	0	0	0	2	1	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1
+dihydroorotate oxidase A	0	0	1	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+NusB antitermination factor	0	0	1	0	0	1	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+(2Fe-2S) ferredoxin	0	0	1	0	0	1	0	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1
+biotin carboxyl carrier protein	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+ATP phosphoribosyltransferase (homohexameric)	0	0	0	0	0	1	0	1	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+2-methyl-6-solanesyl-1,4-benzoquinol methyltransferase	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+demethylmenaquinone methyltransferase	1	0	1	1	1	1	1	1	0	0	1	1	0	0	1	0	1	1	1	1	1	1
+biotin transport system substrate-specific component	0	0	0	0	1	1	1	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+[acyl-carrier-protein] S-malonyltransferase	1	0	0	1	0	1	1	1	0	1	0	1	1	0	1	0	1	1	1	1	1	1
+L-threonine O-3-phosphate decarboxylase	0	0	1	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3685)	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+photosystem II Psb27 protein	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	0
+SSU ribosomal protein S12P methylthiotransferase	0	0	0	0	2	1	0	0	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+tryptophan-rich conserved hypothetical protein	0	0	0	0	0	1	0	0	1	2	1	1	1	0	0	3	3	3	3	3	3	3
+ribosome maturation factor RimP	0	0	0	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+preprotein translocase subunit SecD	0	1	0	0	1	1	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+lipopolysaccharide export system permease protein	1	0	1	0	0	1	0	0	1	1	0	0	0	1	0	0	1	1	1	1	1	1
+branched chain amino acid aminotransferase apoenzyme	1	0	1	2	0	1	0	1	0	0	0	1	0	1	1	0	1	1	1	1	1	1
+ATP-dependent DNA helicase RecG	0	1	0	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+prephenate dehydratase	0	0	0	1	0	0	1	1	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+1-deoxy-D-xylulose 5-phosphate reductoisomerase	0	1	1	1	0	1	1	0	0	0	1	0	1	0	1	0	1	1	1	1	1	1
+polyribonucleotide nucleotidyltransferase	1	0	1	1	0	0	1	1	0	0	1	0	0	1	2	0	1	1	1	1	1	1
+SSU ribosomal protein S20P	0	0	0	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Site-specific DNA recombinase	0	0	1	0	1	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+UDP-N-acetylglucosamine-N-acetylmuramylpentapeptide N-acetylglucosamine transferase	1	0	1	1	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+divalent cation tolerance protein	0	0	0	0	0	1	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	0
+glyceraldehyde 3-phosphate dehydrogenase (NADP+)	1	0	0	0	0	0	1	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+NADPH-glutathione reductase	0	0	0	0	0	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+UDP-glucuronate 4-epimerase	1	2	2	2	0	0	2	1	0	1	1	1	0	1	2	1	4	3	2	3	1	1
+NADP-dependent 3-hydroxy acid dehydrogenase YdfG	0	0	0	1	0	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+glycyl-tRNA synthetase beta chain	0	1	0	0	1	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+LSU ribosomal protein L29P	1	1	1	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+peptide/nickel transport system ATP-binding protein	0	0	1	0	2	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+cytochrome c-type biogenesis protein	1	0	1	0	0	0	1	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1
+cation:H+ antiporter	0	0	0	1	1	1	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1	1
+UDPglucose 6-dehydrogenase	0	1	1	1	0	0	2	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+lipoate-protein ligase A	0	0	0	0	0	1	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+1-acyl-sn-glycerol-3-phosphate acyltransferase	1	0	0	1	0	1	0	1	0	1	0	1	1	0	2	1	2	2	2	2	2	2
+NAD(P)H-binding	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+glucosyl-3-phosphoglycerate synthase	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+DNA topoisomerase I	1	1	1	1	1	1	2	0	0	0	1	1	0	0	1	0	1	1	1	1	1	1
+Histidine kinase-like ATPase domain-containing protein	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3727)	0	0	0	0	0	1	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1	1
+LSU ribosomal protein L22P	1	1	1	1	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	0
+dimethyladenosine transferase	1	0	0	0	1	1	1	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+glutathione synthase	0	1	1	1	0	1	0	1	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+zeta-carotene desaturase	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+tryptophan synthase, beta chain	1	0	0	1	1	1	2	1	0	1	0	0	0	0	1	0	1	1	1	1	1	1
+condensin subunit ScpA	0	0	0	0	0	1	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+geranylgeranyl reductase	0	0	0	0	0	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit B	0	0	1	1	0	0	1	1	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+omega-6 fatty acid desaturase (delta-12 desaturase)	0	0	2	0	0	2	0	0	2	1	0	0	0	0	0	2	2	2	2	2	2	2
+D-fructose 1,6-bisphosphatase /sedoheptulose 1,7-bisphosphatase	1	1	0	0	0	0	0	0	0	1	1	1	1	0	1	0	1	1	1	1	1	1
+adenylyltransferase and sulfurtransferase	1	0	1	0	2	1	1	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+PAP_fibrillin	0	0	2	0	0	2	0	0	0	0	0	0	0	1	2	2	2	2	2	2	2	2
+Phage integrase family protein	0	0	0	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+Excinuclease ABC subunit A	0	1	0	1	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+tRNA-U16,U17-dihydrouridine synthase	1	0	0	0	0	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+Ubiquinone/menaquinone biosynthesis C-methylase UbiE	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1	1
+protein translocase subunit secF	0	1	0	0	1	1	0	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+GTP-binding protein Era	0	0	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1
+RNase H-fold protein, predicted Holliday junction resolvase	0	0	0	0	0	1	0	0	0	0	1	0	1	1	1	0	1	1	1	1	1	1
+L-ascorbate metabolism protein UlaG, beta-lactamase superfamily	1	1	2	0	0	2	1	0	0	1	0	0	0	1	2	1	2	2	2	2	2	2
+UDP-N-acetylmuramate--L-alanine ligase	1	0	0	2	1	0	1	0	1	1	0	0	1	1	0	1	1	1	1	1	1	1
+uroporphyrinogen-III synthase	0	0	0	0	1	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+D-alanyl-D-alanine dipeptidase	0	0	0	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1	1
+tRNA(Ile)-lysidine synthase	1	0	0	1	1	1	1	0	0	0	1	2	0	0	0	1	1	1	1	1	1	1
+nickel-type superoxide dismutase maturation protease	0	0	1	0	0	0	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+epoxyqueuosine reductase	0	0	1	0	1	1	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+amidophosphoribosyltransferase	1	2	1	1	0	1	1	2	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+phytoene synthase	1	0	1	0	0	1	0	1	0	1	0	1	1	0	0	0	1	1	1	1	1	1
+RNAse III	0	0	1	1	1	1	0	0	0	1	1	0	1	0	1	0	1	1	1	1	1	0
+Hypoxanthine phosphoribosyltransferase	1	2	0	0	0	1	1	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+pimeloyl-[acyl-carrier protein] methyl ester esterase	0	0	1	0	0	0	0	0	0	0	2	0	0	0	1	1	1	1	1	1	1	1
+nicotinate-nucleotide pyrophosphorylase [carboxylating]	1	1	1	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1
+phosphoribosylaminoimidazole-succinocarboxamide synthase	0	0	0	1	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1	1
+ribose-phosphate pyrophosphokinase	1	0	0	1	0	0	0	1	1	1	1	0	1	0	1	0	1	1	1	1	1	1
+phosphoribosylformylglycinamidine synthase subunit II	0	0	1	1	0	1	1	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+peptidyl-prolyl cis-trans isomerase B (cyclophilin B)	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF2499)	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	1
+anthranilate phosphoribosyltransferase	0	0	0	0	1	0	1	0	1	1	1	1	0	0	0	1	1	1	1	1	1	1
+3-deoxy-D-arabinoheptulosonate-7-phosphate synthase	0	0	1	1	1	1	0	0	0	0	0	0	0	0	2	0	1	1	1	1	1	1
+TIGR00159 family protein	0	0	1	0	1	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1
+cell division protein FtsW	1	0	1	1	1	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1	1
+TIGR03792 family protein	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1	1
+LL-diaminopimelate aminotransferase apoenzyme	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1	1	1	1	1	1
+UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	1	0	0	1	0	1	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1	1
+Short-chain dehydrogenase	0	1	0	0	0	1	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+protein of unknown function (DUF1824)	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+Glutaredoxin	0	0	0	0	0	1	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+4-diphosphocytidyl-2-C-methyl-D-erythritol kinase	1	0	0	1	0	1	0	1	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+Fe-S cluster biogenesis protein NfuA, 4Fe-4S-binding domain	1	0	1	1	1	0	1	1	1	0	1	1	1	0	0	0	1	1	1	1	1	0
+YggT family protein	0	1	0	0	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1
+Uncharacterized conserved protein, DUF1330 family	0	1	2	2	0	1	1	0	0	0	0	0	0	0	2	1	2	1	1	1	1	1
+SSU ribosomal protein S4P	0	0	0	1	0	1	1	0	1	0	1	0	1	0	0	1	1	1	1	1	1	0
+acetolactate synthase, small subunit	1	0	1	1	0	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+SSU ribosomal protein S9P	1	0	0	1	1	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+transcriptional regulator, LuxR family	0	0	0	0	0	1	0	0	0	1	1	1	0	0	0	0	1	1	1	1	1	1
+NADH-FMN oxidoreductase RutF, flavin reductase (DIM6/NTAB) family	0	0	0	0	1	1	0	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1
+Ycf4 protein	0	0	1	0	0	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+LSU ribosomal protein L17P	0	1	0	1	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+photosystem II protein	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+phosphate ABC transporter membrane protein 1, PhoT family	1	0	0	0	0	0	1	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+DNA-directed RNA polymerase subunit alpha	0	1	0	1	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+6,7-dimethyl-8-ribityllumazine synthase	0	0	1	1	1	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF760)	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+phosphate ABC transporter membrane protein 2, PhoT family	1	0	0	0	0	0	1	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+protein of unknown function (DUF1830)	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+photosystem II PsbX protein	0	0	1	0	0	1	0	0	0	1	0	0	1	1	1	0	1	0	1	1	1	0
+Nitrogen fixation protein of unknown function	0	0	1	0	0	1	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1
+Protein of unknown function (DUF3571)	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+LSU ribosomal protein L31P	0	0	0	1	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+7-cyano-7-deazaguanine reductase	0	0	1	0	0	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1	1
+zinc/manganese transport system permease protein	0	1	0	0	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+serine O-acetyltransferase	0	0	0	0	0	1	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3804)	0	0	1	0	0	1	0	0	1	0	0	0	0	1	0	0	1	2	1	1	1	2
+Phosphopantetheine adenylyltransferase	0	1	0	1	0	1	0	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1
+acyl-CoA thioester hydrolase	0	0	1	0	0	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+Hypothetical protein Ycf34	0	0	0	0	0	1	0	0	0	1	0	1	0	0	1	0	1	1	1	1	1	1
+cytochrome c6	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	1	1	2	0	1	1	1
+Protein of unknown function (DUF3082)	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1	1	1
+Glutaredoxin-like domain (DUF836)	0	0	0	0	0	1	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1	0
+manganese transport system permease protein	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+TusA-related sulfurtransferase	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1	1
+protochlorophyllide reductase	0	0	1	1	1	1	0	0	0	0	2	1	0	0	0	2	2	2	2	2	2	2
+nucleoside diphosphate kinase	1	0	1	1	0	0	1	1	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF561)	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3611)	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+ribosomal large subunit pseudouridine synthase F	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+signal recognition particle-docking protein FtsY	0	0	1	0	0	1	1	0	0	1	0	0	0	1	0	0	1	1	1	1	1	1
+Iron-Sulfur binding protein C terminal	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	0
+uroporphyrinogen decarboxylase	0	1	0	1	0	0	1	0	0	1	0	0	0	1	0	1	1	1	1	1	1	2
+tRNA pseudouridine38-40 synthase	0	1	0	1	1	1	1	1	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+formyltetrahydrofolate-dependent phosphoribosylglycinamide formyltransferase	1	0	1	1	0	0	1	1	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+tRNA 2-selenouridine synthase	0	0	0	0	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+8-amino-7-oxononanoate synthase	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+N-acetyl-gamma-glutamyl-phosphate reductase	1	0	1	0	0	0	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+tRNA-i(6)A37 thiotransferase enzyme MiaB	1	0	0	1	2	0	2	1	0	1	1	0	1	0	0	1	1	1	1	1	1	1
+NAD(P)-binding Rossmann-like domain-containing protein	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+shikimate kinase	0	0	0	2	0	1	0	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+Superfamily II RNA helicase	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+protein of unknown function (DUF4346)	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+putative holliday junction resolvase	0	0	0	1	0	1	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1	1
+UDP-galactose 4-epimerase	1	1	0	0	1	0	1	2	0	1	1	1	0	0	1	1	1	1	1	3	1	1
+ATP-dependent helicase Lhr and Lhr-like helicase	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+leucyl-tRNA synthetase	0	1	1	0	1	0	1	1	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+condensin subunit ScpB	0	0	0	1	0	0	0	0	0	0	1	1	0	1	0	1	1	1	1	1	1	1
+tRNA (guanine-N7-)-methyltransferase	0	0	1	1	1	1	1	0	0	0	1	0	0	1	0	0	1	1	1	1	1	1
+dihydrolipoamide dehydrogenase	0	0	1	1	0	0	1	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF1092)	0	0	0	0	0	1	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+thiamine-phosphate diphosphorylase	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+Restriction endonuclease	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+polyphosphate kinase	0	0	1	0	0	1	1	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1
+agmatinase	0	1	1	0	0	2	0	1	1	1	0	0	0	0	0	2	1	1	2	2	1	1
+Protein of unknown function, DUF393	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+cysteinyl-tRNA synthetase	0	1	1	1	0	1	0	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1
+Protein of unknown function (DUF3122)	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+Undecaprenyl-diphosphatase	1	1	0	1	0	0	0	1	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+tRNA threonylcarbamoyl adenosine modification protein YeaZ	0	0	0	0	0	1	0	0	0	1	0	1	0	0	1	0	1	1	1	1	1	1
+YUP8H12.25 {{Arabidopsis thaliana}}-type protein. Metallo peptidase. MEROPS family M50B	0	1	1	1	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+aminomethyltransferase	4	3	0	2	3	1	1	2	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+5-amino-6-(5-phosphoribosylamino)uracil reductase	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+Nicotinamidase-related amidase	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	1	1	1	1	1	1	1
+DNA polymerase III, delta subunit	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase	0	0	0	0	1	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+UDP-N-acetylmuramate dehydrogenase	1	0	0	1	0	0	1	0	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+aspartyl/glutamyl-tRNA(Asn/Gln) amidotransferase subunit C	0	0	1	1	0	1	1	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1
+D-glycerate 3-kinase	1	0	0	0	0	0	1	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+Fe-S cluster assembly iron-binding protein IscA	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	2	1	2	2	2	1	1
+EamA-like transporter family protein	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+DNA mismatch repair protein MutS	0	0	1	0	1	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+protein of unknown function (DUF4336)	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+NAD+ kinase	0	0	0	1	1	1	1	0	0	1	0	1	1	1	1	1	2	2	2	2	2	2
+bacterial translation initiation factor 3 (bIF-3)	0	0	0	1	1	1	0	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+aspartate semialdehyde dehydrogenase	1	1	0	1	0	1	1	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+trigger factor	0	0	0	1	0	1	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+UDP-N-acetylglucosamine 1-carboxyvinyltransferase	0	0	1	1	0	0	0	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+aspartate kinase	1	1	1	1	0	0	0	1	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+putative TIM-barrel protein, nifR3 family/tRNA dihydrouridine synthase A	0	0	1	0	1	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+ATP-dependent DNA helicase DinG	0	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	0
+diaminohydroxyphosphoribosylaminopyrimidine deaminase	0	0	1	1	2	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+arogenate dehydrogenase (NADP)	1	0	1	1	1	1	1	0	0	0	1	0	0	0	1	1	1	1	1	1	1	0
+spermidine synthase	0	1	0	0	0	1	0	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+NDH-1 subunit O	0	0	1	0	0	1	0	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+aspartyl-tRNA synthetase	1	0	0	0	0	1	1	1	1	1	0	0	0	0	0	1	1	1	1	1	1	1
+glutathione peroxidase	1	1	1	2	0	1	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+Glycosyltransferase, GT2 family	1	0	0	1	1	0	0	0	0	1	0	1	1	0	1	1	1	1	1	2	1	0
+ribosome biogenesis GTPase	0	0	0	1	1	0	0	0	1	1	0	0	0	1	0	1	1	1	1	1	1	1
+homoserine kinase	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+septum formation protein	0	1	1	1	1	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+Acetyltransferase, GNAT family	0	0	1	0	0	1	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1
+dihydrofolate synthase / folylpolyglutamate synthase	1	0	1	0	0	0	1	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3177)	0	0	1	0	0	1	0	0	0	0	1	0	0	1	0	0	1	1	1	1	1	1
+acetylornithine aminotransferase apoenzyme	1	0	1	1	2	0	1	1	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+diaminopimelate epimerase	0	1	0	1	1	1	1	0	0	1	0	1	0	1	0	0	1	1	1	1	1	1
+SSU ribosomal protein S6P	1	0	1	1	1	1	0	1	0	0	0	0	0	0	0	2	1	1	1	1	1	1
+precorrin-6Y C5,15-methyltransferase (decarboxylating)	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+penicillin-binding protein 1A	0	0	1	1	1	1	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1
+ribonuclease J	1	1	0	0	0	1	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+Uncharacterized conserved protein, MAPEG superfamily	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+methylenetetrahydrofolate reductase (NADPH)	0	0	0	0	0	1	0	0	0	1	1	1	0	0	0	0	1	1	1	1	1	1
+manganese transport system ATP-binding protein	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+Radical SAM superfamily enzyme YgiQ, UPF0313 family	0	0	0	0	4	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1	1
+UDP-N-acetylmuramoylalanine--D-glutamate ligase	1	0	1	1	0	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+UDP-galactopyranose mutase	0	1	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	2	1	1	0
+PKHD-type hydroxylase	0	0	1	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+acetolactate synthase, large subunit	2	3	0	0	3	1	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+Predicted thiol-disulfide oxidoreductase YuxK, DCC family	0	1	1	1	1	1	1	0	1	0	1	1	0	0	0	0	1	1	1	1	1	0
+cobalt-precorrin-5B (C1)-methyltransferase	0	0	0	0	1	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF3120)	0	0	0	0	0	1	0	0	1	1	0	0	0	0	1	0	1	1	1	1	1	1
+DNA polymerase I	0	0	1	1	0	1	2	0	0	0	1	0	1	0	0	0	1	1	1	1	1	1
+phosphoglucosamine mutase	2	1	1	2	0	1	1	0	0	0	1	0	0	1	0	0	1	1	1	1	1	1
+protein of unknown function (DUF697)	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+creatinine amidohydrolase	0	0	0	0	0	1	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+L-threonine ammonia-lyase	0	1	0	0	2	0	0	1	0	0	1	1	0	1	0	1	1	1	1	1	1	1
+translation initiation factor 1 (eIF-1/SUI1)	0	0	1	0	0	1	0	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1
+6-pyruvoyltetrahydropterin/6-carboxytetrahydropterin synthase	0	0	0	0	0	1	0	0	1	2	0	0	0	1	0	1	2	2	2	2	2	2
+Phosphoglycolate phosphatase, HAD superfamily	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1	1	1	0
+RNA methyltransferase, TrmH family	0	0	1	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Undecaprenyl pyrophosphate synthetase	0	1	1	1	0	0	1	0	1	0	1	0	0	0	0	1	1	1	1	1	1	1
+DNA polymerase III, beta subunit	1	0	1	1	0	1	1	1	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+putative phosphoesterase	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1	1	1	1	1	1	1
+sulfur carrier protein	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+Uncharacterized conserved protein YdiU, UPF0061 family	0	1	1	1	1	0	0	0	0	1	0	1	0	0	1	0	1	1	1	1	1	1
+Predicted PurR-regulated permease PerM	0	0	0	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+precorrin-8X methylmutase	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+transcriptional regulator, GntR family	0	0	0	0	1	1	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Protein of unknown function (DUF2470)	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+formate-dependent phosphoribosylglycinamide formyltransferase	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+NAD(P)H-dependent FMN reductase	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	2	1	1	1	1	1
+PRC-barrel domain-containing protein	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+PD-(D/E)XK nuclease superfamily protein	0	0	0	1	0	0	0	0	1	0	0	1	2	1	0	1	1	1	1	1	1	1
+glucose-6-phosphate isomerase	0	1	1	1	0	0	0	1	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+ferrochelatase	0	1	0	1	1	1	1	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+manganese transport system substrate-binding protein	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1	1
+NAD-reducing hydrogenase large subunit	0	0	0	0	0	0	0	0	1	0	0	0	1	1	0	1	1	1	1	1	1	1
+16S rRNA (cytosine967-C5)-methyltransferase	0	0	1	0	0	1	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1
+mannosyl-3-phosphoglycerate phosphatase	0	0	0	0	0	0	0	0	1	1	0	1	0	0	0	1	1	1	1	1	1	1
+D-amino-acid oxidase	0	0	2	0	0	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+5'-nucleotidase /3'-nucleotidase /exopolyphosphatase	0	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+Putative SOS response-associated peptidase YedK	0	1	0	0	1	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1	1
+beta-carotene hydroxylase	0	0	1	0	0	1	0	0	1	0	0	0	0	1	0	0	1	1	1	1	1	1
+aconitase	0	0	1	1	0	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+FMN adenylyltransferase /riboflavin kinase	0	0	0	1	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1	1
+23S rRNA (cytidine1920-2'-O)/16S rRNA (cytidine1409-2'-O)-methyltransferase	0	0	1	0	0	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1	1
+photosystem II PsbZ protein	0	0	1	0	0	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	0
+plastocyanin	0	0	0	2	0	0	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+SSU ribosomal protein S2P	0	1	0	1	0	0	1	0	0	1	0	1	1	0	1	0	1	1	1	1	1	0
+NADH dehydrogenase subunit H	1	1	0	0	0	1	0	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+NADH dehydrogenase subunit K	1	1	0	0	0	1	1	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+ribonuclease-3 family protein	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1	1
+DNA replication and repair protein RecR	0	0	1	1	1	0	1	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+5-methylcytosine-specific restriction endonuclease McrA	1	0	0	0	1	1	0	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+NADH dehydrogenase subunit J	1	1	0	0	0	1	1	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+translation elongation factor Ts (EF-Ts)	0	2	0	1	0	0	1	0	0	1	0	1	1	0	1	0	1	1	1	1	1	0
+tryptophanyl-tRNA synthetase	1	1	0	0	0	0	1	1	0	0	0	0	1	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF3007)	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+dihydroneopterin aldolase	1	0	0	0	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+cAMP-binding domain of CRP or a regulatory subunit of cAMP-dependent protein kinases	0	0	0	0	0	2	0	0	1	0	0	1	0	0	0	0	2	1	1	1	1	2
+Flavorubredoxin	0	0	0	0	0	0	0	0	0	0	0	0	2	2	0	2	2	2	2	2	2	2
+formyltetrahydrofolate deformylase	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+monothiol glutaredoxin	0	0	0	0	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+uroporphyrinogen-III C-methyltransferase	0	0	1	0	1	1	0	0	0	1	0	0	0	0	0	0	1	1	1	1	1	1
+Uncharacterized membrane protein YhaH, DUF805 family	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1
+Mechanosensitive ion channel	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	1	1	1	1	1	1
+fumarase, class II	0	1	1	1	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+sucrose-phosphate synthase	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+citrate synthase	0	1	0	1	1	1	1	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+2-phosphosulfolactate phosphatase	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+1,4-Dihydroxy-2-naphthoyl-CoA synthase	1	0	0	5	3	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+tRNA U34 5-methylaminomethyl-2-thiouridine-forming methyltransferase MnmC	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+alanyl-tRNA synthetase	1	0	0	1	0	0	2	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+photosystem II oxygen-evolving enhancer protein 2	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+Phenylpropionate dioxygenase, large terminal subunit	0	0	1	0	0	2	0	0	0	0	0	1	0	0	0	2	1	1	2	2	1	1
+acetyl-coenzyme A synthetase	2	3	0	1	2	0	2	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+Thioredoxin	1	2	1	0	0	1	0	1	0	0	1	0	0	1	0	0	1	1	1	1	1	1
+Predicted metal-binding protein (DUF2103)	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1
+carbamoyl-phosphate synthase small subunit	1	1	0	1	0	0	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1	1
+Ferritin	0	0	0	0	0	1	0	0	1	0	0	1	0	0	0	0	1	1	1	1	1	1
+Rhodanese-related sulfurtransferase	0	0	0	0	0	1	0	0	0	1	0	0	0	0	1	0	1	1	1	1	1	1
+signal recognition particle subunit FFH/SRP54 (srp54)	0	1	0	0	0	0	1	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1
+phycocyanobilin:ferredoxin oxidoreductase	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	1	1	1	1	1	0
+pyridoxine 5'-phosphate synthase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+cell division protein FtsQ	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1
+Adenylosuccinate lyase	1	0	1	1	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+Protein of unknown function (DUF1350)	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase	0	0	0	1	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+2Fe-2S iron-sulfur cluster binding domain-containing protein	0	1	0	0	2	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+Predicted peroxiredoxin	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1
+glutamate:Na+ symporter, ESS family	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+iron complex transport system ATP-binding protein	0	0	0	0	0	1	0	0	1	0	1	1	0	0	0	0	1	1	1	1	1	1
+Organic radical activating enzyme	0	0	0	0	0	1	0	0	1	1	0	0	0	0	0	0	1	1	1	1	1	1
+UPF0176 protein	0	0	1	1	0	0	1	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+glutamate racemase	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+deoxyribodipyrimidine photolyase-related protein	0	1	1	1	0	1	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	0
+Predicted Zn-dependent peptidase	0	0	0	0	1	0	0	0	0	2	0	0	2	0	2	2	2	2	2	2	2	0
+Protein of unknown function (DUF3769)	0	0	1	0	0	1	0	0	0	1	1	0	0	1	1	0	1	1	1	1	1	1
+bacterial peptide chain release factor 1 (bRF-1)	1	1	0	1	0	1	0	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+phytol kinase	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+histidyl-tRNA synthetase	0	0	0	1	1	0	0	2	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+CYTH domain-containing protein	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+Protein of unknown function (DUF3134)	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+Cupin domain protein	0	0	2	0	0	1	1	0	0	1	1	1	0	0	1	1	1	2	2	2	1	2
+NTP pyrophosphatase, house-cleaning of non-canonical NTPs	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	1	1	1	1	1
+Phospho-N-acetylmuramoyl-pentapeptide-transferase	1	0	0	1	0	2	1	1	0	1	0	0	0	0	0	2	2	2	1	3	1	2
+nitrilase	0	0	0	0	2	0	1	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+16S rRNA (cytidine1402-2'-O)-methyltransferase	1	1	0	1	0	0	0	1	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+SSU ribosomal protein S16P	0	1	0	1	0	0	0	0	0	0	0	1	0	1	0	1	1	1	1	1	1	1
+chloride channel protein, CIC family	0	0	1	0	2	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+photosystem II biogenesis protein Psp29	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	1	1	1	1	1	1	1
+triacylglycerol lipase	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+starch synthase	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+arginine decarboxylase	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+dihydroorotase	1	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	1
+argininosuccinate synthase	1	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	2	1	1
+alanine racemase	0	0	0	1	1	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+phosphate starvation-inducible protein PhoH	1	0	0	1	0	0	1	1	0	0	0	1	0	1	0	1	1	1	1	1	1	1
+oligopeptidase A Metallo peptidase. MEROPS family M03A	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+DNA polymerase III, epsilon subunit	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+N-acetylmuramoyl-L-alanine amidase	0	0	0	1	0	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+all-trans-nonaprenyl-diphosphate synthase	0	1	0	1	1	0	0	0	0	1	1	0	0	0	0	1	1	1	1	1	1	1
+3'(2'), 5'-bisphosphate nucleotidase	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+NAD(P)H-quinone oxidoreductase subunit I	1	1	0	0	0	1	1	0	0	1	0	1	0	0	0	0	1	1	1	1	1	1
+HlyD family secretion protein	0	0	1	1	3	0	1	0	0	1	2	0	2	0	1	1	2	2	3	3	3	1
+Protein of unknown function (DUF3148)	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1	1	1	1	1	1	1	0
+Branched-chain amino acid aminotransferase/4-amino-4-deoxychorismate lyase	0	0	1	0	0	1	0	0	0	1	0	0	0	0	0	0	1	1	1	1	1	1
+biotin synthase	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+Alpha/beta hydrolase of unknown function (DUF1400)	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+D-alanyl-D-alanine carboxypeptidase / D-alanyl-D-alanine-endopeptidase (penicillin-binding protein 4)	0	0	0	0	0	1	0	0	0	1	0	1	0	1	0	0	1	1	1	1	1	0
+UDP-N-acetylglucosamine pyrophosphorylase /glucosamine-1-phosphate N-acetyltransferase	0	1	0	1	0	0	1	0	0	0	1	0	0	0	1	1	1	1	1	1	1	1
+glutamate-5-semialdehyde dehydrogenase	0	0	0	0	0	0	1	1	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+shikimate dehydrogenase	0	1	1	1	1	1	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1
+protein of unknown function (DUF1995)	0	0	0	0	0	1	0	0	0	0	0	1	0	1	0	0	1	1	1	1	1	1
+L-threonine synthase	0	0	0	1	1	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1	1
+adenosylcobyric acid synthase (glutamine-hydrolysing)	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+SnoaL-like domain-containing protein	0	0	1	0	1	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+peptidoglycan glycosyltransferase	1	0	0	1	0	0	1	0	0	0	0	0	1	1	0	1	1	1	1	1	1	1
+Protein of unknown function	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	1	1	1	1	1	1	1
+D-alanine--D-alanine ligase	1	0	0	1	0	0	1	0	0	0	1	0	1	0	0	1	1	1	1	1	1	1
+NAD(P)H-quinone oxidoreductase subunit L	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	1	1	1	1	1	1	0
+Protein of unknown function (DUF751)	0	0	0	0	0	1	0	0	0	1	0	1	0	0	0	1	0	1	0	1	1	1
+Protein of unknown function (DUF1232)	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	1	1	1	1	1	1
+RNA polymerase sigma factor, sigma-70 family	0	0	1	0	0	0	0	0	0	1	0	0	0	1	0	0	1	1	1	1	1	1
+preQ(0) biosynthesis protein QueC	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	1	1	1	1	1	1
+Protein of unknown function (DUF2488)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+transcriptional regulator, BolA protein family	0	0	0	1	0	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+Translation initiation factor IF-2, N-terminal region	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1	1	1	1
+prolycopene isomerase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+putative mRNA 3-end processing factor	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1	1	1	1
+signal peptidase II Aspartic peptidase. MEROPS family A08	0	0	0	1	1	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1
+DNA helicase/exodeoxyribonuclease V, gamma subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+tRNA uridine 5-carboxymethylaminomethyl modification enzyme/methylenetetrahydrofolate--tRNA-(uracil-5-)-methyltransferase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+Protein of function (DUF2518)	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1
+Family of unknown function (DUF490)	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1
+GMP synthase - Glutamine amidotransferase	0	2	1	0	2	0	1	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1
+adenine phosphoribosyltransferase	1	1	0	0	2	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1
+3-phosphoshikimate 1-carboxyvinyltransferase	1	0	0	1	0	0	0	1	0	0	1	0	0	0	0	1	1	1	1	1	1	1
+Glucose-1-phosphate thymidylyltransferase	0	2	1	2	1	1	2	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0
+Uncharacterized protein family UPF0016	0	0	0	0	0	1	0	0	0	1	1	0	0	0	1	0	1	0	1	1	1	0
+protein of unknown function (DUF4332)	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1	1
+tryptophan synthase, alpha chain	1	0	0	1	1	0	1	1	0	1	0	0	0	1	0	0	1	1	1	1	1	1
+neurotransmitter:Na+ symporter, NSS family	0	0	1	1	0	0	0	0	0	0	0	1	0	0	1	0	1	1	1	1	0	1
+ATP-dependent RNA helicase CsdA	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	1	1	1	1
+phosphoribosyl-ATP pyrophosphatase /phosphoribosyl-AMP cyclohydrolase	0	0	0	0	1	0	0	0	0	1	0	0	0	1	0	0	1	1	1	1	1	1
+carboxymethylenebutenolidase	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	1	0	1	0	1	1
+transcriptional regulator, ArsR family	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1
+exodeoxyribonuclease V beta subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+Major Facilitator Superfamily protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1
+protein of unknown function (DUF1816)	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	1	1	1	1	0	1	0
+glyceraldehyde-3-phosphate dehydrogenase (NAD+)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1	1
+Protein-S-isoprenylcysteine O-methyltransferase Ste14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	1	1	1
+chromate transporter	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	0	1	1	1
+import apparatus Tic20-like	0	0	0	0	0	0	0	0	1	0	1	0	1	0	0	0	1	1	0	0	0	1
+Rhomboid family protein	0	0	0	0	0	1	0	0	0	0	1	0	0	0	0	0	0	1	1	0	1	1
+DNA helicase/exodeoxyribonuclease V, alpha subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1	1	1	1
+NitT/TauT family transport system permease protein	0	0	1	0	2	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0
+hydrogenase nickel incorporation protein HypA/HybF	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0
+protein of unknown function (DUF1543)	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	1	0	1	0
+Hydrogenase nickel incorporation protein HypB	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0
+UDP-glucuronate decarboxylase	0	0	0	1	1	0	2	2	0	0	0	1	0	0	0	1	2	1	1	1	0	1
+NitT/TauT family transport system substrate-binding protein	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0
+Uncharacterized conserved protein	1	1	0	1	10	0	0	0	0	0	0	0	0	0	1	1	1	0	0	0	1	1
+anti-anti-sigma factor	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	1	1	0	1	0
+glucose-1-phosphate cytidylyltransferase	0	0	0	1	1	0	1	2	0	0	1	0	0	1	0	0	1	1	1	1	0	0
+Hydrogenase/urease accessory protein HupE	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	0
+3-hydroxyisobutyrate dehydrogenase/2-hydroxy-3-oxopropionate reductase	1	2	0	1	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted phosphodiesterase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	1	0	0
+CrcB protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	1	1
+thioredoxin reductase	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+photosystem II PsbY protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	1	0	0	0
+cyanate lyase	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0
+amino acid/amide ABC transporter ATP-binding protein 2, HAAT family (TC 3.A.1.4.-)	2	0	0	0	1	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Sulfotransferase family protein	0	0	0	1	0	1	0	1	0	0	1	0	0	1	1	0	1	0	0	2	0	0
+nitrate/nitrite transport system permease protein	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0
+Autotransporter beta-domain-containing protein	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1
+putative proteasome-type protease	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+carbamoyltransferase	0	1	0	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	0	0	0	1
+Uncharacterized conserved protein, Ntn-hydrolase superfamily	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1
+Sugar transferase involved in LPS biosynthesis (colanic, teichoic acid)	0	0	1	1	0	0	0	0	0	0	1	0	0	0	2	0	1	1	2	0	1	1
+asparagine synthase (glutamine-hydrolysing)	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1
+nitrate/nitrite transport system substrate-binding protein	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0
+N-carbamoyl-L-amino-acid hydrolase	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1
+methylthioribose-1-phosphate isomerase	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+CbbQ/NirQ/NorQ C-terminal	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid/amide ABC transporter ATP-binding protein 1, HAAT family (TC 3.A.1.4.-)	2	0	0	0	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycerol kinase	0	1	0	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Carbonic anhydrase or acetyltransferase, isoleucine patch superfamily	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Osmotically-inducible protein OsmY, contains BON domain	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+malate dehydrogenase (oxaloacetate-decarboxylating)(NADP+)	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+photosystem I subunit 8	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	1
+carotene isomerase	1	1	0	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+DNA modification methylase	1	1	0	0	0	0	0	2	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+Murein DD-endopeptidase MepM and murein hydrolase activator NlpD, contain LysM domain	1	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Arylsulfotransferase (ASST)	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	1	0	0	1	0	0
+OmpA family protein	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted HD phosphohydrolase	0	1	0	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+cytochrome b6-f complex subunit 8	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0
+uncharacterized protein, MTH1187 family	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1
+Invasin beta-domain of outer membrane	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1
+transcriptional regulator, AlpA family	0	0	0	0	1	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	1	0
+succinate dehydrogenase / fumarate reductase flavoprotein subunit	1	0	0	1	1	0	1	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0
+TRAP-type mannitol/chloroaromatic compound transport system, substrate-binding protein	1	1	0	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+TRAP transporter, DctM subunit	2	2	0	1	2	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Protein of unknown function (DUF3307)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+dTDP-4-dehydrorhamnose 3,5-epimerase	0	1	1	1	1	1	1	0	0	0	0	0	0	0	0	0	1	1	1	1	0	0
+protein of unknown function (DUF4214)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	2	0
+glutamate synthase conserved region-containing protein	0	1	0	0	1	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Dolichyl-phosphate-mannose-protein mannosyltransferase	0	0	0	0	1	0	0	0	0	0	1	0	0	0	1	0	0	0	1	0	0	0
+Protein of unknown function (DUF3750)	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+thioester reductase domain-containing protein	0	1	0	2	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MFS transporter, NNP family, nitrate/nitrite transporter	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+malate dehydrogenase	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-dehydro-3-deoxyglucarate aldolase	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ATP-binding cassette, subfamily B, MsbA	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+methionyl-tRNA synthetase	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+acetyl-CoA acyltransferase 2	1	1	0	2	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Protein of unknown function (DUF2029)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1
+nuclease homologue	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GST-like protein	1	0	0	2	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+Amidohydrolase	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+assimilatory nitrite reductase (ferredoxin) precursor	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+Z1 domain-containing protein	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1
+3-deoxy-D-manno-octulosonic-acid transferase	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+DNA (cytosine-5)-methyltransferase 1	1	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1
+N-acetylneuraminate synthase	0	0	0	0	0	0	2	2	0	2	1	0	0	2	2	0	1	0	1	1	0	0
+photosystem I subunit 9	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0
+A/G-specific DNA-adenine glycosylase	1	1	0	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycine amidinotransferase/scyllo-inosamine-4-phosphate amidinotransferase 1	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glutamine synthetase, type III	0	1	0	0	0	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+succinyldiaminopimelate desuccinylase	0	1	0	1	1	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-lactate dehydrogenase (cytochrome)	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Copper binding protein, plastocyanin/azurin family	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+phosphonatase-like hydrolase	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+2,3,4,5-tetrahydropyridine-2,6-dicarboxylate N-succinyltransferase	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+TRAP-type mannitol/chloroaromatic compound transport system, small permease component	1	1	0	1	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+NAD(P)-dependent nickel-iron dehydrogenase flavin-containing subunit	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+succinate dehydrogenase subunit B	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+2-methylcitrate dehydratase PrpD	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribonucleoside-diphosphate reductase alpha subunit	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+dihydroflavonol-4-reductase	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphate ABC transporter substrate-binding protein, PhoT family (TC 3.A.1.7.1)	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Hemolysin activation/secretion protein	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	1	0
+Chromosome segregation protein Spo0J, contains ParB-like nuclease domain	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-glutaminase	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ATP-dependent protease La	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+homoserine O-acetyltransferase	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Maleate cis-trans isomerase	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Photosystem II reaction center N protein (psbN)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0
+O-antigen ligase	0	0	1	0	0	0	0	0	0	0	1	0	0	1	1	0	1	1	1	1	1	1
+Acetoin utilization deacetylase AcuC	1	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+FAD dependent oxidoreductase TIGR03364	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+restriction system protein	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0
+L-glutamine synthetase (EC 6.3.1.2)	0	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Peroxiredoxin	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid/amide ABC transporter membrane protein 1, HAAT family (TC 3.A.1.4.-)	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-dehydro-3-deoxyphosphooctonate aldolase (KDO 8-P synthase)	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+lipopolysaccharide transport system permease protein	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0
+Predicted oxidoreductase (related to aryl-alcohol dehydrogenase)	1	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+cyclic pyranopterin monophosphate synthase subunit MoaC	0	0	0	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+pteridine reductase	1	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+decaprenylphospho-beta-D-ribofuranose 2-oxidase	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0	1	0	0
+menaquinone-dependent protoporphyrinogen oxidase	0	0	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0
+assimilatory nitrate reductase (ferredoxin) precursor	0	0	0	0	2	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0
+adenylate cyclase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+Sulfotransferase domain-containing protein	0	1	0	0	0	0	0	1	0	0	0	0	0	0	2	1	0	0	1	1	0	0
+dTDP-4-dehydrorhamnose reductase	0	0	1	1	2	1	1	0	0	0	0	0	0	0	0	0	1	1	0	2	0	0
+3-demethylubiquinone-9 3-methyltransferase	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+NAD(P)-dependent nickel-iron dehydrogenase diaphorase component subunit HoxU	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+HPP family protein	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1
+Polysaccharide lyase	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+S-(hydroxymethyl)glutathione dehydrogenase / alcohol dehydrogenase	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Glycosyl transferase family 11	1	0	0	0	0	0	1	0	0	0	0	1	1	0	0	0	1	0	0	0	0	0
+two-component system, OmpR family, osmolarity sensor histidine kinase EnvZ	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Monoamine oxidase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Membrane protein involved in the export of O-antigen and teichoic acid	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	2	1	0	0	0	1	0
+ribosomal large subunit pseudouridine synthase B	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3'(2'),5'-bisphosphate nucleotidase	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphoglycolate phosphatase	0	1	0	1	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Predicted kinase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Uncharacterized SAM-binding protein YcdF, DUF218 family	0	0	0	0	2	1	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0
+D-sedoheptulose 7-phosphate isomerase	0	0	0	1	0	0	2	1	0	0	0	0	0	1	0	1	1	0	1	1	0	0
+UDP-2-acetamido-3-amino-2,3-dideoxy-glucuronate N-acetyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+rod shape determining protein RodA	1	0	0	1	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+carbohydrate ABC transporter membrane protein 1, CUT1 family	0	0	0	0	2	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+HAD-superfamily phosphatase, subfamily IIIC/FkbH-like domain-containing protein	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+CubicO group peptidase, beta-lactamase class C family	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-keto-4-pentenoate hydratase/2-oxohepta-3-ene-1,7-dioic acid hydratase (catechol pathway)	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Virulence-associated protein E	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+capsule biosynthesis phosphatase	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+N-acylneuraminate cytidylyltransferase	0	0	0	0	1	0	2	2	0	2	0	0	0	2	1	0	0	0	1	1	0	0
+5-hydroxyisourate hydrolase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyl transferase family 2	1	0	1	1	0	1	1	1	0	0	0	0	0	1	0	1	1	2	1	2	1	0
+TonB family C-terminal domain-containing protein	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Acyltransferase family	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+ABC-type multidrug transport system, ATPase and permease component	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Rhamnose utilisation protein RhaD, predicted bifunctional aldolase and dehydrogenase	0	1	0	0	1	0	2	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0
+Helicase conserved C-terminal domain-containing protein	0	0	0	0	0	0	0	0	0	1	2	0	0	0	0	0	0	0	1	0	0	0
+Dehydrogenase E1 component	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+methyltransferase, FkbM family	0	0	0	0	1	1	0	0	1	0	0	0	0	1	2	0	0	2	0	4	0	0
+Transglutaminase-like superfamily protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Asp-tRNAAsn/Glu-tRNAGln amidotransferase A subunit	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glyoxylase, beta-lactamase superfamily II	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+4-hydroxy-2-oxoheptanedioate aldolase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Uncharacterized membrane protein YeiH	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid ABC transporter membrane protein 2, PAAT family	0	2	0	0	2	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Beta-glucosidase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+leader peptidase (prepilin peptidase) / N-methyltransferase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+D-glycero-alpha-D-manno-heptose 1-phosphate guanylyltransferase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+putative transferase, LIC12162 family	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Isopenicillin N synthase	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+arabinose-5-phosphate isomerase	1	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+T5orf172 domain-containing protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	1	0	0
+protein-L-isoaspartate(D-aspartate) O-methyltransferase	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+L,D-transpeptidase catalytic domain	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycerol-3-phosphate dehydrogenase (NAD(P)+)	1	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid ABC transporter ATP-binding protein, PAAT family	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyltransferase family 10 (fucosyltransferase) C-term	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+thymidylate synthase, flavin-dependent	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Peptidase family M23	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+NDP-sugar epimerase, includes UDP-GlcNAc-inverting 4,6-dehydratase FlaA1 and capsular polysaccharide biosynthesis protein EpsC	0	0	0	1	0	1	0	0	0	2	0	0	0	1	0	0	0	1	1	1	0	1
+cyclopropane fatty acyl phospholipid synthase	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+CotH protein	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Phytanoyl-CoA dioxygenase (PhyH)	0	3	0	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0	0	1	0	2
+dTDP-glucose 4,6-dehydratase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Curli biogenesis system outer membrane secretion channel CsgG	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0
+sigma-54 dependent trancsriptional regulator	1	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+molecular chaperone IbpA	0	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+UDP-N-Acetylglucosamine 2-epimerase	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Site-specific recombinase XerD	0	0	0	2	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+hemoglobin/transferrin/lactoferrin receptor protein	0	0	0	3	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+poly(glycerol-phosphate) alpha-glucosyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+prophage CP4-like integrase	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+23S rRNA m(5)U-1939 methyltransferase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2,4-dienoyl-CoA reductase	0	0	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Sugar phosphate isomerase/epimerase	0	0	0	0	0	0	0	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0
+Macrocin-O-methyltransferase (TylF)	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1
+2OG-Fe(II) oxygenase superfamily protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0
+bidirectional hydrogenase complex protein HoxE	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+polysaccharide export outer membrane protein	0	0	0	1	0	1	0	0	0	0	0	0	0	1	1	1	1	1	1	1	1	1
+exosortase/archaeosortase family protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+outer membrane transport energization protein ExbD	0	0	0	2	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+TPR repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Deoxyadenosine/deoxycytidine kinase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+D-glycero-alpha-D-manno-heptose-7-phosphate kinase	0	0	0	1	0	0	2	1	0	0	0	0	0	0	0	1	1	0	0	0	0	0
+2-deoxy-D-gluconate 3-dehydrogenase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Repeat domain-containing protein	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Methyltransferase domain	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1
+type I restriction enzyme, S subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+polyphosphate kinase 2, PA0141 family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Ferritin and Dps	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+exonuclease	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Inosine-uridine nucleoside N-ribohydrolase	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid ABC transporter substrate-binding protein, PAAT family	0	1	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Uncharacterised nucleotidyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Glucose / Sorbosone dehydrogenase	0	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycolate oxidase iron-sulfur subunit	1	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+superoxide dismutase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-alanine dehydrogenase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+conserved hypothetical integral membrane protein	0	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Ankyrin repeat-containing protein	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Exodeoxyribonuclease VII large subunit	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Superfamily I DNA and/or RNA helicase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+2-polyprenyl-6-methoxyphenol hydroxylase and related FAD-dependent oxidoreductases	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+carbohydrate ABC transporter substrate-binding protein, CUT1 family	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Putative NADPH-quinone reductase (modulator of drug activity B)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+Radical SAM superfamily protein	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Methyltransferase FkbM domain-containing protein	0	0	0	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+coproporphyrinogen III oxidase, anaerobic (EC 1.3.99.22)	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Malate/lactate/ureidoglycolate dehydrogenase, LDH2 family	0	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+carboxylesterase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+acetolactate synthase-1/2/3 large subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	1	0	0
+dimethylaniline monoxygenase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycolate oxidase	1	0	0	0	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+N-acetylglucosaminyl deacetylase, LmbE family	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+Protoporphyrinogen oxidase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Pyridoxamine 5'-phosphate oxidase	0	1	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+molybdenum cofactor guanylyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+putative sugar O-methyltransferase	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-hydroxychromene-2-carboxylate isomerase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Polysaccharide deacetylase	1	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+anhydro-N-acetylmuramic acid kinase	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+UDP-2,3-diacylglucosamine pyrophosphatase LpxH	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+D-alpha,beta-D-heptose 1,7-bisphosphate phosphatase	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	1	1	0	0	1	0	0
+2-Methylisocitrate lyase, PEP mutase family	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+molybdopterin synthase subunit MoaE	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+carbohydrate ABC transporter membrane protein 2, CUT1 family	0	0	0	0	2	0	5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Peptidoglycan/LPS O-acetylase OafA/YrhL, contains acyltransferase and SGNH-hydrolase domains	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0
+MurNAc alpha-1-phosphate uridylyltransferase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+outer membrane transport energization protein ExbB	0	0	0	5	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+type IV pilus assembly protein PilC	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+DNA-binding regulatory protein, YebC/PmpR family	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Choline-glycine betaine transporter	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted oxidoreductase	0	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+aliphatic nitrilase	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0
+Iron-sulfur cluster-binding domain-containing protein	0	1	0	0	0	0	1	0	0	0	1	0	0	0	0	0	1	0	0	0	0	0
+two-component system, OmpR family, phosphate regulon response regulator PhoB	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+leucine dehydrogenase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3-deoxy-D-manno-octulosonate 8-phosphate phosphatase (KDO 8-P phosphatase)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1
+glycine betaine/proline transport system permease protein	0	1	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Uncharacterized protein involved in exopolysaccharide biosynthesis	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	1
+catalase/peroxidase HPI	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Aminoglycoside 3-N-acetyltransferase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+gamma-glutamyltransferase 1 Threonine peptidase. MEROPS family T03	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+beta-N-acetylhexosaminidase/beta-glucosidase	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycosyltransferase domain-containing protein	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribonucleoside-diphosphate reductase class II	0	0	0	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+type IV pilus assembly protein PilB	0	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Zn-dependent hydrolases, including glyoxylases	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyltransferase family 17	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Arylsulfatase A	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Metallo-beta-lactamase superfamily protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+protein of unknown function (DUF4956)	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+putative N-acetyltransferase, MSMEG_0567 N-terminal domain family	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0
+DNA-N1-methyladenine dioxygenase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+hypothetical protein/glutamate-1-semialdehyde 2,1-aminomutase	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+LlaMI restriction endonuclease	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+radical SAM additional 4Fe4S-binding SPASM domain-containing protein	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+putative two-component hybrid sensor and regulator	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+AAA domain-containing protein	0	0	0	0	1	0	0	0	0	0	1	0	0	0	0	1	0	1	0	0	0	0
+dipeptidase. Metallo peptidase. MEROPS family M19	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Histidine biosynthesis protein	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyltransferase (GlcNAc)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Radical SAM superfamily enzyme, MoaA/NifB/PqqE/SkfB family	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+solute:Na+ symporter, SSS family	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+putative hydrolase of the HAD superfamily	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0
+cation diffusion facilitator family transporter	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3-deoxy-manno-octulosonate cytidylyltransferase (CMP-KDO synthetase)	0	0	0	1	1	0	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+cyclic pyranopterin monophosphate synthase subunit MoaA	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+GDP/UDP-N,N'-diacetylbacillosamine 2-epimerase (hydrolysing)	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0
+molybdopterin molybdochelatase	0	1	0	0	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+glucose 1-dehydrogenase	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MFS transporter, MHS family, proline/betaine transporter	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Restriction endonuclease S subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+RND family efflux transporter, MFP subunit	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Sugar lactone lactonase YvrE	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Exodeoxyribonuclease I subunit C	1	0	0	1	0	0	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+amino acid/amide ABC transporter membrane protein 2, HAAT family (TC 3.A.1.4.-)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+PPIC-type PPIASE domain-containing protein	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	1	1	0
+putative glycosyltransferase, TIGR04372 family	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0
+capsular exopolysaccharide family	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	0
+D-isomer specific 2-hydroxyacid dehydrogenase, NAD binding domain	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+N-acetyl sugar amidotransferase	0	0	0	0	0	0	0	0	0	2	0	0	0	1	0	0	0	0	0	0	0	0
+iron complex transport system permease protein	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Glycosyl transferases group 1	0	0	0	0	0	1	0	0	0	2	1	0	0	1	0	1	0	0	1	0	1	0
+Transketolase, pyrimidine binding domain	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Signal transduction histidine kinase	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+colanic acid biosynthesis protein WcaH	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	1
+VTC domain-containing protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Putative flippase GtrA (transmembrane translocase of bactoprenol-linked glucose)	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0	0
+Protein-tyrosine phosphatase	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	1	0	1	1	0	1	0
+Acetyltransferase (isoleucine patch superfamily)	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glucose dehydrogenase-B	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribonuclease Z	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted hydrolases or acyltransferases (alpha/beta hydrolase superfamily)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+NAD+ synthase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+6-phosphofructokinase	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+hydrophobe/amphiphile efflux-1 (HAE1) family protein	1	0	0	1	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted permeases	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-threonine ammonia-lyase (EC 4.3.1.19)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-amino-3-ketobutyrate coenzyme A ligase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycolate oxidase FAD binding subunit	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+carboxylesterase type B	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+succinate dehydrogenase subunit A	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+choline dehydrogenase	0	2	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+beta-1,4-mannosyl-glycoprotein beta-1,4-N-acetylglucosaminyltransferase	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+ADP-heptose:LPS heptosyltransferase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+xylulokinase (EC 2.7.1.17)	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+23S rRNA (guanosine2251-2'-O)-methyltransferase	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Alcohol dehydrogenase, class IV	0	1	0	1	1	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+molybdenum cofactor biosynthesis protein B	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+L-fuculose-phosphate aldolase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Poly(3-hydroxybutyrate) depolymerase	0	0	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+rfaE bifunctional protein, domain I	0	1	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+transcriptional regulator, BadM/Rrf2 family	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Uncharacterized conserved protein, DUF1501 family	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Fructose-bisphosphate aldolase class Ia, DhnA family	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+UDP-N-acetyl-2-amino-2-deoxyglucuronate dehydrogenase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphate uptake regulator, PhoU	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Asparagine synthase/Glutamine amidotransferase domain	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily protein	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted metal-dependent peptidase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+photosystem II PsbI protein	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+Response regulator receiver domain	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+putative flavoprotein involved in K+ transport	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Protein of unknown function (DUF3137)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+DNA-3-methyladenine glycosylase II	1	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glycerol-3-phosphate dehydrogenase	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Predicted SAM-depedendent methyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1
+YadA-like C-terminal region	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	1	0	0	1
+Formyl transferase	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	1	0	0	0
+Cupin domain-containing protein	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-alanine-DL-glutamate epimerase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+CBS domain-containing protein	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+phosphoenolpyruvate synthase (EC 2.7.9.2)	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid ABC transporter membrane protein 1, PAAT family	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+C-methyltransferase C-terminal domain-containing protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+dioxygenase alpha subunit	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+type I restriction enzyme M protein	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0
+Protein N-acetyltransferase, RimJ/RimL family	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+monooxygenase FAD-binding protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+thymidine kinase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+extracellular solute-binding protein, family 3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+hexulose-6-phosphate isomerase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+type IV pilus assembly protein PilQ	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Pyruvate/2-oxoglutarate dehydrogenase complex dihydrolipoamidedehydrogenase (E3) component and related enzyme	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+glutamine synthetase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+AAA domain-containing protein, putative AbiEii toxin, Type IV TA system	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+4-hydroxybenzoate polyprenyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0
+MazG nucleotide pyrophosphohydrolase domain-containing protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+acetyl esterase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Superinfection immunity protein	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+diguanylate cyclase	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MSMEG_0570 family protein	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0
+O-6-methylguanine DNA methyltransferase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+iron complex transport system substrate-binding protein	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+O-antigen chain-terminating methyltransferase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+molybdopterin synthase subunit MoaD	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+LemA protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Capsule polysaccharide biosynthesis protein	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+EpsG family protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1
+Cytidine and deoxycytidylate deaminase zinc-binding region	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-aspartate aminotransferase apoenzyme	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Ca2+-binding protein, RTX toxin-related	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Poly A polymerase head domain-containing protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Beta-lactamase-like protein	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Protein of unknown function (DUF2958)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+sugar O-acyltransferase, sialic acid O-acetyltransferase NeuD family	0	0	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+SOUL heme-binding protein	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+exonuclease RecJ	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Acyl-CoA synthetase (AMP-forming)/AMP-acid ligase II	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+taurine transport system substrate-binding protein	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+succinate dehydrogenase subunit C	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+heat-inducible transcription repressor HrcA	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MFS transporter, PAT family, beta-lactamase induction signal transducer AmpG	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+hippurate hydrolase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3-carboxy-cis,cis-muconate cycloisomerase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+orotate phosphoribosyltransferase (EC 2.4.2.10)/orotidine-5'-phosphate decarboxylase (EC 4.1.1.23)	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+O(6)-alkylguanine repair protein YbaZ	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+protein of unknown function (DUF4116)	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+concentrative nucleoside transporter, CNT family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+RNA polymerase sigma-70 factor, ECF subfamily	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+diaminobutyrate-pyruvate transaminase/4-aminobutyrate aminotransferase / (S)-3-amino-2-methylpropionate transaminase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+L-2-hydroxyglutarate oxidase LhgO	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0	0
+Glycosyltransferase sugar-binding region containing DXD motif-containing protein	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+Superfamily II DNA or RNA helicase	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	1	0	0
+SsrA-binding protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribosome-dependent ATPase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+adenosylhomocysteine nucleosidase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+protein of unknown function (DUF3578)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Phosphoribosyl-ATP pyrophosphohydrolase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phytanoyl-CoA hydroxylase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+arsenite transporter, ACR3 family	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+type I restriction enzyme, R subunit	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0
+Mn2+ and Fe2+ transporters of the NRAMP family	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+glutamate dehydrogenase (NADP)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+twitching motility protein PilT	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Capsular polysaccharide biosynthesis protein	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Succinate dehydrogenase/fumarate reductase, flavoprotein subunit	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+small multidrug resistance pump	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Small ligand-binding sensory domain FIST	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribonucleoside-diphosphate reductase beta chain	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Biotin carboxylase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Acetyltransferase (GNAT) domain	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+periplasmic chaperone for outer membrane proteins SurA	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+4-hydroxy-tetrahydrodipicolinate synthase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+L-threonine aldolase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphonate dehydrogenase	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Asparagine synthase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+iron-sulfur cluster assembly protein	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyltransferase family 25 (LPS biosynthesis protein)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+Uncharacterized conserved protein YbjQ, UPF0145 family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glycosyl transferase family 90	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+glutaredoxin	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Fatty acid hydroxylase superfamily protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phenazine biosynthesis protein PhzF family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+autotransporter-associated beta strand repeat-containing protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	1	0
+GMP reductase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+dihydroorotate dehydrogenase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Flavin-dependent oxidoreductase, luciferase family (includes alkanesulfonate monooxygenase SsuD and methylene tetrahydromethanopterin reductase)	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+3-oxoacyl-[acyl-carrier protein] reductase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+2-polyprenyl-3-methyl-5-hydroxy-6-metoxy-1,4-benzoquinol methylase	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+pyruvate formate lyase activating enzyme	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+alanine or glycine:cation symporter, AGCS family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Na+/proline symporter	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+oxidoreductase, short-chain dehydrogenase/reductase family protein	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+DNA replication and repair protein RecN	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+thymidylate synthase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphonopyruvate decarboxylase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+hypothetical protein (DUF2334)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Nitroreductase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GtrA-like protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+3-methyl-2-oxobutanoate hydroxymethyltransferase	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+mitochondrial genome maintenance exonuclease 1	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+surface protein	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0
+arylsulfatase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+CDP-alcohol phosphatidyltransferase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+ATPase family associated with various cellular activities (AAA)	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+FdhD protein	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+EF hand	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ADP-glyceromanno-heptose 6-epimerase precursor	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+prolyl 4-hydroxylase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+prepilin-type N-terminal cleavage/methylation domain-containing protein	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Uncharacterized conserved protein, heparinase superfamily	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+HpcH/HpaI aldolase/citrate lyase family protein	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+protein of unknown function (DUF3883)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+ADP-ribose pyrophosphatase YjhB, NUDIX family	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+putative quinone oxidoreductase, YhdH/YhfP family	0	0	0	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+L-fuconolactonase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+tRNA(Arg) A34 adenosine deaminase TadA	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Coenzyme PQQ synthesis protein D (PqqD)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+soluble lytic murein transglycosylase	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+23S rRNA pseudouridine1911/1915/1917 synthase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphoenolpyruvate mutase	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+putative ABC transporter, inner membrane subunit	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+HupE / UreJ protein	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MscS family membrane protein	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Nucleoside-diphosphate-sugar epimerases	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0
+phosphonoacetate hydrolase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+radical SAM protein, MSMEG_0568 family	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0
+Uncharacterized conserved protein, DUF924 family	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Biopolymer transport protein ExbB/TolQ	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+leucyl/phenylalanyl-tRNA--protein transferase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+phosphate permease, putative	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Formylglycine-generating enzyme, required for sulfatase activity, contains SUMF1/FGE domain	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+surface carbohydrate biosynthesis protein	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Outer membrane receptor proteins, mostly Fe transport	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+amino acid/amide ABC transporter substrate-binding protein, HAAT family	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+pyruvate flavodoxin oxidoreductase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+choline-sulfatase	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+ribonucleotide diphosphate reductase beta subunit	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+8-oxo-dGTP diphosphatase	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+alcohol dehydrogenase (NADP+)	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Small-conductance mechanosensitive channel	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

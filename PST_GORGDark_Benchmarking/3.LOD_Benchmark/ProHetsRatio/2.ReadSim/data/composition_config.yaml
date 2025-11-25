@@ -1,0 +1,39 @@
+70_Het_30_Pro:
+  Heterotroph: 70
+  Prochlorococcus: 30
+80_Het_20_Pro:
+  Heterotroph: 80
+  Prochlorococcus: 20
+90_Het_10_Pro:
+  Heterotroph: 90
+  Prochlorococcus: 10
+95_Het_5_Pro:
+  Heterotroph: 95
+  Prochlorococcus: 5
+99.5_Het_0.5_Pro:
+  Heterotroph: 99.5
+  Prochlorococcus: 0.5
+99.6_Het_0.4_Pro:
+  Heterotroph: 99.6
+  Prochlorococcus: 0.4
+99.7_Het_0.3_Pro:
+  Heterotroph: 99.7
+  Prochlorococcus: 0.3
+99.85_Het_0.15_Pro:
+  Heterotroph: 99.85
+  Prochlorococcus: 0.15
+99.8_Het_0.2_Pro:
+  Heterotroph: 99.8
+  Prochlorococcus: 0.2
+99.95_Het_0.05_Pro:
+  Heterotroph: 99.95
+  Prochlorococcus: 0.05
+99.99_Het_0.01_Pro:
+  Heterotroph: 99.99
+  Prochlorococcus: 0.01
+99.9_Het_0.1_Pro:
+  Heterotroph: 99.9
+  Prochlorococcus: 0.1
+99_Het_1_Pro:
+  Heterotroph: 99
+  Prochlorococcus: 1

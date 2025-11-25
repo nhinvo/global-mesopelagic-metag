@@ -1,0 +1,7 @@
+executor: slurm
+jobs: 20
+cores: 1
+
+default-resources:
+    slurm_partition: sched_mit_chisholm
+    runtime: 100

@@ -1,0 +1,13 @@
+sample	bam_path	metagenomic
+241209Chi_bc1020	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1020.bam	False
+241209Chi_bc1015	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1015.bam	False
+241209Chi_bc1021	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1021.bam	False
+241209Chi_bc1017	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1017.bam	False
+241209Chi_bc1019	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1019.bam	False
+241209Chi_bc1022	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1022.bam	False
+241209Chi_bc1018	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1018.bam	False
+241209Chi_bc1016	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/241209Chi/r84147_20250131_192536/1_A01/hifi_reads/m84147_250131_193320_s1.hifi_reads.bc1016.bam	False
+240718Chi_bc1011	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/240718Chi/1_A01/hifi_reads/m84147_240808_190802_s2.hifi_reads.bc1011.bam	False
+240718Chi_bc1010	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/240718Chi/1_A01/hifi_reads/m84147_240808_190802_s2.hifi_reads.bc1010.bam	False
+240718Chi_bc1012	/orcd/data/chisholm/002/hstor001/chisholmlab/experiment_repository/2024/240718Chi/1_A01/hifi_reads/m84147_240808_190802_s2.hifi_reads.bc1012.bam	False
+230329Chi_bc1008	/orcd/data/chisholm/002/eofe-data008/chisholmlab/experiment_repository/2021/HIFI_Genome_Closing_Project/230329Chi/run2/1_A01/m64408e_230512_184305.demux.8--8.bam	False

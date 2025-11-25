@@ -1,0 +1,55 @@
+snakefile: workflow/Snakefile
+configfile: inputs/config.yaml
+
+rerun-incomplete: True
+latency-wait: 120
+keep-going: True
+keep-incomplete: False
+
+# conda specifications
+use-conda: True
+conda-frontend: mamba
+conda-prefix: /orcd/data/chisholm/002/hstor001/bioinfo/projects/24_metaG_deep_analysis/gorg_amz_classifier/.snakemake/conda # useful if you have a previous package installation of the pipeline
+
+# unlock: True  
+# dry-run: True  # useful to see
+
+# SLURM Specifications
+cluster: 
+  mkdir -p logs/{rule} &&
+  sbatch
+    --partition={resources.partition}
+    --ntasks={resources.tasks}
+    --cpus-per-task={resources.cpus_per_task}
+    --mem={resources.mem}
+    --time={resources.time}
+    --job-name={rule}-%j
+    --output="logs/{rule}/{wildcards}.out"
+    --error="logs/{rule}/{wildcards}.err"
+
+
+# HPC Resource Specifications 
+# number of jobs/processes/samples running at once 
+jobs: 10  
+
+# adjust as needed (increase time and mem if input files are large)
+default-resources: 
+  - partition="mit_preemptable"
+  - time="10:00:00"  # adjust according to partition 
+  - mem=250000  # adjust according to partition 
+  - cpus_per_task=1  # do not change; most rules are not multi-threaded 
+  - tasks=1  # do not change; all rules only require 1 task 
+
+# adjust as needed (increase cpus_per_task and mem if input files are large)
+set-resources:
+  # multi-threaded rules (allocate more cores)
+  - run_trim_PE:cpus_per_task=20
+  - kaiju_run:cpus_per_task=20
+  - blast_reads:cpus_per_task=20
+  - normalize_reads:cpus_per_task=20
+
+  # memory intensive rules
+  - run_trim_PE:mem=250000
+  - kaiju_run:mem=250000
+  - blast_reads:mem=250000
+  - normalize_reads:mem=250000
